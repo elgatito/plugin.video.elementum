@@ -3050,3 +3050,7 @@ msgstr "Voor ontwikkelaars"
 msgctxt "#30907"
 msgid "Log debug messages for parsing"
 msgstr "Debugberichten van de parser loggen"
+
+msgctxt "#30908"
+msgid "Keep an extra buffer for already played video, % of memory size"
+msgstr ""

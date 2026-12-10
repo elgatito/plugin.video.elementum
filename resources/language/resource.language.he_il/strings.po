@@ -3054,3 +3054,7 @@ msgstr "למפתחים"
 msgctxt "#30907"
 msgid "Log debug messages for parsing"
 msgstr "רישום הודעות ניפוי שגיאות של הניתוח"
+
+msgctxt "#30908"
+msgid "Keep an extra buffer for already played video, % of memory size"
+msgstr ""
