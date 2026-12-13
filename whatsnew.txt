@@ -6,7 +6,7 @@
     - It is driven by community.
     - Source is open, so you can fork everything and contribute back.
 
-[B][COLOR red]0.1.120[/COLOR][/B] - 2026-11-17
+[B][COLOR red]0.1.120[/COLOR][/B] - 2026-12-13
     - Added a JSON API (/api) to Elementum for clients that are not Kodi, like the Samsung TV app, with Swagger UI at /api/docs. It uses the login and password from "Addon Startup → Authorization → Remote host login/password". Set a login on any network you do not fully trust.
     - Elementum dialogs, questions and notifications can now be shown by such a client too (UI host). Kodi is asked only when no client is connected.
     - Settings are now also written to settings.json in the addon profile for the Elementum binary and shared library, and are rewritten whenever you change them. Elementum can start from this file without Kodi.
@@ -23,7 +23,17 @@
     - The shows of an actor no longer include reality shows, talk shows and other appearances as themselves.
     - Fixed Kodi using more and more CPU and memory the longer it runs: two Elementum threads made Kodi keep every notification queued forever. (Thanks to @enderyildirim)
     - Added "Keep an extra buffer for already played video" to memory storage settings: up to 50% more memory keeps the pieces you have just watched, so a short seek back does not download them again. Off by default. (Thanks to @andresiko)
+    - Torrents find peers faster, especially behind a VPN: dead trackers were removed from the built-in list, and "Add extra trackers" now defaults to "Best trackers" instead of "All known trackers". Each tracker name had to be looked up one at a time, and dead ones held up the rest for about 10 seconds each.
     - Fixed Elementum opening a new connection to Kodi's JSON-RPC every second during playback, which filled kodi.log with "New connection added" / "Disconnection detected" lines.
+    - Seeking, especially back, continues faster: the piece the player waits for is downloaded before pieces still pending from the earlier position, and memory storage no longer throws away the pieces of the new position right after a seek. (Thanks to @andresiko)
+    - Elementum stops waiting for a piece once the player has closed the stream.
+    - Fixed playback being stopped and the torrent removed when a tracker sync (ie. Trakt) saved the resume point of a library item while it was paused.
+    - In remote mode, with Kodi on another machine, links to leftover files, extra audio tracks, provider callbacks and the status page point to Elementum again, not to Kodi.
+    - Fixed Elementum hanging on reading an expired cache entry, which made every following listing wait forever. (Thanks to @andresiko)
+    - Fixed Elementum not restarting when one of its loops was stuck waiting for Kodi, after which listings showed only the movies already in cache.
+    - Elementum no longer starts about 10 seconds late behind a VPN that blocks the local DNS server, when internal DNS is turned off.
+    - Cookie sync of the built-in search renews its GitHub sign-in by itself, as GitHub now expires sign-ins after 8 hours. If that fails, choosing a Gist asks to sign in again instead of showing "No Gists found".
+    - Signing in to Scrob with a device token now says that an API key is needed, instead of failing with "invalid character '<'".
 
 [B][COLOR red]0.1.119[/COLOR][/B] - 2026-11-06
     - Added "Test search providers" to "Providers" settings: choose a movie, TV show episode or season, anime episode or a text query, and every enabled search provider is tested at once. For each provider you see whether it responded in time, how many results it returned from each site, which results cannot be used and why (ie. torrent file cannot be downloaded or magnet link has no info hash), and the requests it made through the internal proxy with their status.
