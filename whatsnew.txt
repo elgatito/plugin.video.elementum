@@ -34,6 +34,7 @@
     - Elementum no longer starts about 10 seconds late behind a VPN that blocks the local DNS server, when internal DNS is turned off.
     - Cookie sync of the built-in search renews its GitHub sign-in by itself, as GitHub now expires sign-ins after 8 hours. If that fails, choosing a Gist asks to sign in again instead of showing "No Gists found".
     - Signing in to Scrob with a device token now says that an API key is needed, instead of failing with "invalid character '<'".
+    - Movies in lists keep their year when Kodi shows the list again, for example after a full screen trailer, instead of "Year: Not available". (Thanks to @andresiko)
 
 [B][COLOR red]0.1.119[/COLOR][/B] - 2026-11-06
     - Added "Test search providers" to "Providers" settings: choose a movie, TV show episode or season, anime episode or a text query, and every enabled search provider is tested at once. For each provider you see whether it responded in time, how many results it returned from each site, which results cannot be used and why (ie. torrent file cannot be downloaded or magnet link has no info hash), and the requests it made through the internal proxy with their status.
