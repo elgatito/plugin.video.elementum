@@ -3053,3 +3053,7 @@ msgstr "Für Entwickler"
 msgctxt "#30907"
 msgid "Log debug messages for parsing"
 msgstr "Debug-Meldungen des Parsers protokollieren"
+
+msgctxt "#30908"
+msgid "Keep an extra buffer for already played video, % of memory size"
+msgstr ""

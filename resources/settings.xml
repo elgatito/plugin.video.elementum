@@ -27,12 +27,13 @@
 
           <setting id="memory_size" label="30318" type="number" default="100" enable="eq(-4,false)" visible="eq(-5,1)" />
           <setting id="auto_adjust_memory_size" label="30499" type="bool" default="true" visible="eq(-6,1)" />
+          <setting id="memory_played_buffer" label="30908" type="slider" option="int" range="0,10,50" default="0" visible="eq(-7,1)" />
 
-          <setting id="info_30348" type="text" label="30348" enable="false" visible="eq(-7,0)" />
-          <setting id="info_30349" type="text" label="30349" enable="false" visible="eq(-8,1)" />
-          <setting id="info_30350" type="text" label="30350" enable="false" visible="eq(-9,1)" />
-          <setting id="info_30351" type="text" label="30351" enable="false" visible="eq(-10,2)" />
-          <setting id="info_30352" type="text" label="30352" enable="false" visible="eq(-11,3)" />
+          <setting id="info_30348" type="text" label="30348" enable="false" visible="eq(-8,0)" />
+          <setting id="info_30349" type="text" label="30349" enable="false" visible="eq(-9,1)" />
+          <setting id="info_30350" type="text" label="30350" enable="false" visible="eq(-10,1)" />
+          <setting id="info_30351" type="text" label="30351" enable="false" visible="eq(-11,2)" />
+          <setting id="info_30352" type="text" label="30352" enable="false" visible="eq(-12,3)" />
 
         <setting id="download_file_strategy" type="enum" label="30653" lvalues="30654|30655|30656" default="0" />
 
