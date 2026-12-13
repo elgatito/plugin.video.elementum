@@ -23,6 +23,7 @@
     - The shows of an actor no longer include reality shows, talk shows and other appearances as themselves.
     - Fixed Kodi using more and more CPU and memory the longer it runs: two Elementum threads made Kodi keep every notification queued forever. (Thanks to @enderyildirim)
     - Added "Keep an extra buffer for already played video" to memory storage settings: up to 50% more memory keeps the pieces you have just watched, so a short seek back does not download them again. Off by default. (Thanks to @andresiko)
+    - Fixed Elementum opening a new connection to Kodi's JSON-RPC every second during playback, which filled kodi.log with "New connection added" / "Disconnection detected" lines.
 
 [B][COLOR red]0.1.119[/COLOR][/B] - 2026-11-06
     - Added "Test search providers" to "Providers" settings: choose a movie, TV show episode or season, anime episode or a text query, and every enabled search provider is tested at once. For each provider you see whether it responded in time, how many results it returned from each site, which results cannot be used and why (ie. torrent file cannot be downloaded or magnet link has no info hash), and the requests it made through the internal proxy with their status.
