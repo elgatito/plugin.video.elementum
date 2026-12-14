@@ -122,6 +122,7 @@ class T(unittest.TestCase):
         a = stubs["elementum.addon"]
         a.ADDON = mock.Mock(getSetting=lambda k: store.get(k, ""))
         a.ADDON_ID = "id"
+        a.ADDON_PATH = self.d
         stubs["elementum.daemon"].shutdown = lambda: None
         stubs["elementum.logger"].log = mock.Mock()
         c = stubs["elementum.config"]
@@ -131,6 +132,8 @@ class T(unittest.TestCase):
         stubs["elementum.util"].interface_language = lambda: "de"
         writes = []
         stubs["elementum.settings_file"].write_settings_file = lambda: writes.append(1)
+        stubs["elementum.settings_file"].collect_settings = sf.collect_settings
+        stubs["elementum.settings_file"].WRITEBACK_KEYS = sf.WRITEBACK_KEYS
         mspec = importlib.util.spec_from_file_location("mon", os.path.join(HERE, "..", "resources", "site-packages", "elementum", "monitor.py"))
         with mock.patch.dict(sys.modules, stubs):
             mon = importlib.util.module_from_spec(mspec)
@@ -139,7 +142,12 @@ class T(unittest.TestCase):
             store["trakt_token"] = "x"
             m.onSettingsChanged()
             self.assertEqual(writes, [])
-            store["t"] = "y"  # not a write-back key: monitored values unchanged -> write + reload
+            store["trakt_username"] = "u"  # a token refresh writes several keys, each fires an event
+            m.onSettingsChanged()
+            m.onSettingsChanged()
+            self.assertEqual(writes, [])
+            store["t"] = "y"  # not a write-back key -> write + reload, once
+            m.onSettingsChanged()
             m.onSettingsChanged()
             self.assertEqual(writes, [1])
 
