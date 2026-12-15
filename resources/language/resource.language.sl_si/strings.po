@@ -3071,3 +3071,27 @@ msgstr "Beleži sporočila za odpravljanje napak razčlenjevanja"
 msgctxt "#30908"
 msgid "Keep an extra buffer for already played video, % of memory size"
 msgstr ""
+
+msgctxt "#30909"
+msgid "Jellyfin"
+msgstr ""
+
+msgctxt "#30910"
+msgid "Jellyfin library folder (mirror of the library with HTTP links, empty: off)"
+msgstr "Mapa knjižnice Jellyfin (kopija knjižnice s povezavami HTTP, prazno: izklopljeno)"
+
+msgctxt "#30911"
+msgid "Elementum address for Jellyfin (empty: LAN address)"
+msgstr "Naslov Elementuma za Jellyfin (prazno: naslov v lokalnem omrežju)"
+
+msgctxt "#30912"
+msgid "Jellyfin server address (to refresh its library)"
+msgstr "Naslov strežnika Jellyfin (za osvežitev njegove knjižnice)"
+
+msgctxt "#30913"
+msgid "Jellyfin API key"
+msgstr "Ključ API za Jellyfin"
+
+msgctxt "#30914"
+msgid "Jellyfin user to sync watched state with (empty: first administrator)"
+msgstr "Uporabnik Jellyfin za usklajevanje stanja ogledanega (prazno: prvi skrbnik)"

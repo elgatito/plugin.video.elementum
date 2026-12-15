@@ -3053,3 +3053,27 @@ msgstr "Registar mensagens de depuração da análise"
 msgctxt "#30908"
 msgid "Keep an extra buffer for already played video, % of memory size"
 msgstr ""
+
+msgctxt "#30909"
+msgid "Jellyfin"
+msgstr ""
+
+msgctxt "#30910"
+msgid "Jellyfin library folder (mirror of the library with HTTP links, empty: off)"
+msgstr "Pasta da biblioteca do Jellyfin (cópia da biblioteca com ligações HTTP, vazio: desativado)"
+
+msgctxt "#30911"
+msgid "Elementum address for Jellyfin (empty: LAN address)"
+msgstr "Endereço do Elementum para o Jellyfin (vazio: endereço da rede local)"
+
+msgctxt "#30912"
+msgid "Jellyfin server address (to refresh its library)"
+msgstr "Endereço do servidor Jellyfin (para atualizar a sua biblioteca)"
+
+msgctxt "#30913"
+msgid "Jellyfin API key"
+msgstr "Chave de API do Jellyfin"
+
+msgctxt "#30914"
+msgid "Jellyfin user to sync watched state with (empty: first administrator)"
+msgstr "Utilizador do Jellyfin para sincronizar o estado de visto (vazio: primeiro administrador)"

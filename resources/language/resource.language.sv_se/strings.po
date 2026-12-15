@@ -3057,3 +3057,27 @@ msgstr "Logga felsökningsmeddelanden för analysering"
 msgctxt "#30908"
 msgid "Keep an extra buffer for already played video, % of memory size"
 msgstr ""
+
+msgctxt "#30909"
+msgid "Jellyfin"
+msgstr ""
+
+msgctxt "#30910"
+msgid "Jellyfin library folder (mirror of the library with HTTP links, empty: off)"
+msgstr "Jellyfin-biblioteksmapp (kopia av biblioteket med HTTP-länkar, tom: av)"
+
+msgctxt "#30911"
+msgid "Elementum address for Jellyfin (empty: LAN address)"
+msgstr "Elementums adress för Jellyfin (tom: LAN-adress)"
+
+msgctxt "#30912"
+msgid "Jellyfin server address (to refresh its library)"
+msgstr "Jellyfin-serverns adress (för att uppdatera dess bibliotek)"
+
+msgctxt "#30913"
+msgid "Jellyfin API key"
+msgstr "Jellyfin API-nyckel"
+
+msgctxt "#30914"
+msgid "Jellyfin user to sync watched state with (empty: first administrator)"
+msgstr "Jellyfin-användare att synkronisera sett-status med (tom: första administratören)"

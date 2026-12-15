@@ -3058,3 +3058,27 @@ msgstr "רישום הודעות ניפוי שגיאות של הניתוח"
 msgctxt "#30908"
 msgid "Keep an extra buffer for already played video, % of memory size"
 msgstr ""
+
+msgctxt "#30909"
+msgid "Jellyfin"
+msgstr ""
+
+msgctxt "#30910"
+msgid "Jellyfin library folder (mirror of the library with HTTP links, empty: off)"
+msgstr "תיקיית ספריית Jellyfin (העתק של הספרייה עם קישורי HTTP, ריק: כבוי)"
+
+msgctxt "#30911"
+msgid "Elementum address for Jellyfin (empty: LAN address)"
+msgstr "כתובת Elementum עבור Jellyfin (ריק: כתובת ברשת המקומית)"
+
+msgctxt "#30912"
+msgid "Jellyfin server address (to refresh its library)"
+msgstr "כתובת שרת Jellyfin (לרענון הספרייה שלו)"
+
+msgctxt "#30913"
+msgid "Jellyfin API key"
+msgstr "מפתח API של Jellyfin"
+
+msgctxt "#30914"
+msgid "Jellyfin user to sync watched state with (empty: first administrator)"
+msgstr "משתמש Jellyfin לסנכרון מצב הצפייה (ריק: המנהל הראשון)"

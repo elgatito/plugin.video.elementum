@@ -3057,3 +3057,27 @@ msgstr "Debug-Meldungen des Parsers protokollieren"
 msgctxt "#30908"
 msgid "Keep an extra buffer for already played video, % of memory size"
 msgstr ""
+
+msgctxt "#30909"
+msgid "Jellyfin"
+msgstr ""
+
+msgctxt "#30910"
+msgid "Jellyfin library folder (mirror of the library with HTTP links, empty: off)"
+msgstr "Jellyfin-Bibliotheksordner (Spiegel der Bibliothek mit HTTP-Links, leer: aus)"
+
+msgctxt "#30911"
+msgid "Elementum address for Jellyfin (empty: LAN address)"
+msgstr "Elementum-Adresse für Jellyfin (leer: LAN-Adresse)"
+
+msgctxt "#30912"
+msgid "Jellyfin server address (to refresh its library)"
+msgstr "Jellyfin-Serveradresse (zum Aktualisieren seiner Bibliothek)"
+
+msgctxt "#30913"
+msgid "Jellyfin API key"
+msgstr "Jellyfin-API-Schlüssel"
+
+msgctxt "#30914"
+msgid "Jellyfin user to sync watched state with (empty: first administrator)"
+msgstr "Jellyfin-Benutzer für den Abgleich des Gesehen-Status (leer: erster Administrator)"
