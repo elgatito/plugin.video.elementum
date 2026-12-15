@@ -52,6 +52,7 @@
         <setting id="jellyfin_elementum_url" type="text" label="30911" default="" />
         <setting id="jellyfin_url" type="text" label="30912" default="" />
         <setting id="jellyfin_api_key" type="text" label="30913" default="" option="hidden" />
+        <setting id="jellyfin_user" type="text" label="30914" default="" />
 
         <setting type="sep"/>
         <setting id="torrents_path" type="folder" label="30451" default="special://temp/elementum_torrents/" source="auto" option="writeable" />

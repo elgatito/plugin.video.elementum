@@ -3073,3 +3073,7 @@ msgstr ""
 msgctxt "#30913"
 msgid "Jellyfin API key"
 msgstr ""
+
+msgctxt "#30914"
+msgid "Jellyfin user to sync watched state with (empty: first administrator)"
+msgstr ""
