@@ -47,6 +47,12 @@
         <setting id="action_cmd_reset_path_library" type="action" label="30498" action="RunPlugin(plugin://plugin.video.elementum/cmd/reset_path/library)" />
         <setting id="action_cmd_open_path_library" type="action" label="30562" option="close" action="RunPlugin(plugin://plugin.video.elementum/cmd/open_path/library)" />
 
+        <setting type="lsep" label="30909" />
+        <setting id="jellyfin_library_path" type="folder" label="30910" default="" source="auto" option="writeable" />
+        <setting id="jellyfin_elementum_url" type="text" label="30911" default="" />
+        <setting id="jellyfin_url" type="text" label="30912" default="" />
+        <setting id="jellyfin_api_key" type="text" label="30913" default="" option="hidden" />
+
         <setting type="sep"/>
         <setting id="torrents_path" type="folder" label="30451" default="special://temp/elementum_torrents/" source="auto" option="writeable" />
         <setting id="action_cmd_reset_path_torrents" type="action" label="30498" action="RunPlugin(plugin://plugin.video.elementum/cmd/reset_path/torrents)" />
