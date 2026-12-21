@@ -3081,3 +3081,7 @@ msgstr "Κλειδί API του Jellyfin"
 msgctxt "#30914"
 msgid "Jellyfin user to sync watched state with (empty: first administrator)"
 msgstr "Χρήστης Jellyfin για συγχρονισμό της κατάστασης προβολής (κενό: ο πρώτος διαχειριστής)"
+
+msgctxt "#30915"
+msgid "Make Elementum available at elementum.local in the local network"
+msgstr "Διαθεσιμότητα του Elementum στο elementum.local στο τοπικό δίκτυο"

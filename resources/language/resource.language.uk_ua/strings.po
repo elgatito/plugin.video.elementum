@@ -3078,3 +3078,7 @@ msgstr "API-ключ Jellyfin"
 msgctxt "#30914"
 msgid "Jellyfin user to sync watched state with (empty: first administrator)"
 msgstr "Користувач Jellyfin для синхронізації переглянутого (порожньо: перший адміністратор)"
+
+msgctxt "#30915"
+msgid "Make Elementum available at elementum.local in the local network"
+msgstr "Зробити Elementum доступним за адресою elementum.local у локальній мережі"

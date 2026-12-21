@@ -3082,3 +3082,7 @@ msgstr "מפתח API של Jellyfin"
 msgctxt "#30914"
 msgid "Jellyfin user to sync watched state with (empty: first administrator)"
 msgstr "משתמש Jellyfin לסנכרון מצב הצפייה (ריק: המנהל הראשון)"
+
+msgctxt "#30915"
+msgid "Make Elementum available at elementum.local in the local network"
+msgstr "הפוך את Elementum לזמין בכתובת elementum.local ברשת המקומית"

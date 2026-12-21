@@ -452,6 +452,7 @@
         <setting id="local_host" label="30764" type="text" default="" />
         <setting id="remote_host" label="30411" type="text" default="127.0.0.1" />
         <setting id="remote_port" label="30410" type="number" default="65220" />
+        <setting id="local_discovery" label="30915" type="bool" default="false" />
 
         <!-- Addon authorization -->
         <setting label="30648" type="lsep" />

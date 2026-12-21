@@ -3077,3 +3077,7 @@ msgstr "Jellyfinin API-avain"
 msgctxt "#30914"
 msgid "Jellyfin user to sync watched state with (empty: first administrator)"
 msgstr "Jellyfin-käyttäjä, jonka katselutila synkronoidaan (tyhjä: ensimmäinen ylläpitäjä)"
+
+msgctxt "#30915"
+msgid "Make Elementum available at elementum.local in the local network"
+msgstr "Tee Elementum saatavaksi lähiverkossa osoitteessa elementum.local"

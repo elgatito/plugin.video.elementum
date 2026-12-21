@@ -3081,3 +3081,7 @@ msgstr "Cheia API Jellyfin"
 msgctxt "#30914"
 msgid "Jellyfin user to sync watched state with (empty: first administrator)"
 msgstr "Utilizatorul Jellyfin cu care se sincronizează starea vizionării (gol: primul administrator)"
+
+msgctxt "#30915"
+msgid "Make Elementum available at elementum.local in the local network"
+msgstr "Fă Elementum disponibil la elementum.local în rețeaua locală"

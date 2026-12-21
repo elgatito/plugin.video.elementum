@@ -3079,3 +3079,7 @@ msgstr "Jellyfin API-kulcs"
 msgctxt "#30914"
 msgid "Jellyfin user to sync watched state with (empty: first administrator)"
 msgstr "Jellyfin felhasználó a megtekintési állapot szinkronizálásához (üres: az első rendszergazda)"
+
+msgctxt "#30915"
+msgid "Make Elementum available at elementum.local in the local network"
+msgstr "Az Elementum elérhetővé tétele az elementum.local címen a helyi hálózaton"
