@@ -15,6 +15,7 @@ import {
 import { useDebouncedCallback } from 'use-debounce';
 import { t } from '../i18n';
 import { KodiLabel, ProviderIcon, ProviderTag } from '../kodi-label';
+import { ChooseFilesModal } from '../torrent-files';
 
 const debounceWaitTime = 500;
 
@@ -240,6 +241,7 @@ const Statistics: FC<IStatisticsProps> = ({ totalDownloadRate, totalUploadRate, 
   const [state, dispatch] = useReducer(queryReducer, initialState);
   const { loading, results, value, searched } = state;
   const [torrent, setTorrent] = useState<ResultView>();
+  const [chooseFilesOf, setChooseFilesOf] = useState<string>();
 
   const debounceSearchChange = useDebouncedCallback(async (query: string) => {
     const searchType = getSearchType(torrentType);
@@ -312,7 +314,9 @@ const Statistics: FC<IStatisticsProps> = ({ totalDownloadRate, totalUploadRate, 
 
     if (download) {
       const uri = new URLSearchParams(path.split('?')[1]).get('uri') ?? '';
-      await fetch(`/torrents/add?uri=${encodeURIComponent(uri)}`);
+      // Daemon answers with torrent id when there are several files to choose from
+      const response = await fetch(`/torrents/add?external=1&uri=${encodeURIComponent(uri)}`);
+      if (response.ok) setChooseFilesOf(await response.text());
     } else {
       await fetch(`/${path.replace(/^download\?/, 'play?')}&external=1`);
     }
@@ -420,6 +424,7 @@ const Statistics: FC<IStatisticsProps> = ({ totalDownloadRate, totalUploadRate, 
           />
         </Modal.Actions>
       </Modal>
+      <ChooseFilesModal torrentId={chooseFilesOf} onClose={() => setChooseFilesOf(undefined)} />
     </>
   );
 };

@@ -11,6 +11,7 @@ export const strings = {
   yes: 30413,
   no: 30414,
   settings: 30579,
+  selectFileToDownload: 30612,
   finished: 30625,
   play: 30719,
   cancel: 30720,

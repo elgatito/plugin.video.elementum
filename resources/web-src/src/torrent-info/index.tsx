@@ -1,69 +1,17 @@
 import prettyBytes from 'pretty-bytes';
 import React, { useEffect, useState } from 'react';
-import { Grid, GridColumn, GridRow, List, Tab } from 'semantic-ui-react';
+import { Grid, GridColumn, GridRow, Tab } from 'semantic-ui-react';
 import { ITorrent } from '../dataStructure';
 import { getRefreshRate } from '../Services/settings';
 import { t } from '../i18n';
+import { TorrentFiles } from '../torrent-files';
 import PieceMap from './piece-map';
 
 interface ITorrentInfoItemProps {
   torrent: ITorrent;
 }
 
-interface Tree {
-  [key: string]: Tree;
-}
-
-const getFileTree = (files: string[][]): Tree => {
-  const tree: Tree = {};
-
-  files.forEach((f) => {
-    let parentNode = tree;
-
-    for (let i = 0; i < f.length; i += 1) {
-      const pathChunk = f[i];
-
-      if (!(pathChunk in parentNode)) {
-        parentNode[pathChunk] = {};
-      }
-
-      parentNode = parentNode[pathChunk];
-    }
-  });
-
-  return tree;
-};
-
-const renderFileTree = (files: string[][]): JSX.Element => {
-  const renderTree = (tree: Tree): JSX.Element[] =>
-    Object.keys(tree).map((k) => {
-      const isFolder = Object.keys(tree[k]).length > 0;
-
-      return (
-        <List.List key={k}>
-          <List.Item>
-            <List.Icon name={isFolder ? 'folder' : 'file'} />
-            <List.Content>
-              {isFolder ? <List.Header>{k}</List.Header> : <List.Description>{k}</List.Description>}
-              {renderTree(tree[k])}
-            </List.Content>
-          </List.Item>
-        </List.List>
-      );
-    });
-
-  const fileTree = getFileTree(files);
-  return (
-    <List>
-      <List.Item>
-        <List.Content>{renderTree(fileTree)}</List.Content>
-      </List.Item>
-    </List>
-  );
-};
-
 const TorrentInfo = ({ torrent }: ITorrentInfoItemProps): JSX.Element => {
-  const [filesList, setFilesList] = useState<string[]>([]);
   const [piecesList, setPiecesList] = useState<string>('');
   const [loading, setLoading] = useState<boolean>(true);
 
@@ -71,14 +19,13 @@ const TorrentInfo = ({ torrent }: ITorrentInfoItemProps): JSX.Element => {
     setLoading(true);
 
     const getInfo = async () => {
-      const regexp = new RegExp('Files.+?:\\s+(?<files>.+?)\\n\\n.+?Pieces:\\s+(?<pieces>.+?)\\n\\n', 'gs');
+      const regexp = new RegExp('Pieces:\\s+(?<pieces>.+?)\\n\\n', 'gs');
       const response = await fetch(`/info?torrentid=${torrent.id}&pieces=true&trackers=false`);
       const info = await response.text();
       const match = regexp.exec(info);
       if (!match || !match.groups) return;
 
-      const { files, pieces } = match.groups;
-      setFilesList(files.split('\n').map((f) => f.trim()));
+      const { pieces } = match.groups;
       setPiecesList(
         pieces
           .split('\n')
@@ -132,12 +79,8 @@ const TorrentInfo = ({ torrent }: ITorrentInfoItemProps): JSX.Element => {
     {
       menuItem: { key: 'files', content: t('files') },
       render: () => (
-        <Tab.Pane loading={loading}>
-          <Grid>
-            <GridRow>
-              <GridColumn>{renderFileTree(filesList.map((f) => f.split('/')))}</GridColumn>
-            </GridRow>
-          </Grid>
+        <Tab.Pane>
+          <TorrentFiles key={torrent.id} torrentId={torrent.id} />
         </Tab.Pane>
       ),
     },
