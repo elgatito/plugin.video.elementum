@@ -6,6 +6,9 @@
     - It is driven by community.
     - Source is open, so you can fork everything and contribute back.
 
+[B][COLOR red]0.1.121[/COLOR][/B] - 2026-12-23
+    - The error shown when the Subtitles folder cannot be created now names the folder and the reason. (Thanks to @srprogrammer)
+
 [B][COLOR red]0.1.120[/COLOR][/B] - 2026-12-13
     - Added a JSON API (/api) to Elementum for clients that are not Kodi, like the Samsung TV app, with Swagger UI at /api/docs. It uses the login and password from "Addon Startup → Authorization → Remote host login/password". Set a login on any network you do not fully trust.
     - Elementum dialogs, questions and notifications can now be shown by such a client too (UI host). Kodi is asked only when no client is connected.
