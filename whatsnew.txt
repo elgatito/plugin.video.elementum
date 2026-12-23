@@ -13,7 +13,7 @@
     - Fixed Web UI torrent actions failing when no Kodi was connected.
     - More questions, progress and notifications (library, trackers, torrents, providers) are shown by a connected client like the Samsung TV app. Questions about Kodi's library still go to Kodi.
     - Elementum now uses libtorrent 1.2. On Raspberry Pi 1 and Zero (linux armv6) it needs Raspberry Pi OS 11 (Bullseye) or newer.
-    - Elementum keeps its listen port and NAT-PMP port mapping on restarts and settings reloads (ie. after a token refresh), so peers do not lose it. Fixed torrents finding no peers when the gateway did not answer NAT-PMP.
+    - Elementum keeps its listen port and NAT-PMP port mapping when settings are reloaded (ie. after a token refresh), so peers do not lose it. Fixed torrents finding no peers when the gateway did not answer NAT-PMP.
     - Multi-season torrents: episodes with the same number in several seasons are told apart by their season folder, so the right file plays without choosing it by hand. (Thanks to @vasilky3)
     - Lists keep their view on the next page, in a genre or a search, instead of taking the view of another Elementum menu or another add-on.
     - Fixed Kodi's library not getting new episodes until Kodi was restarted, when Kodi was closed during a library scan or did not get Elementum's request (ie. running on another machine). The periodic library update now also runs with "Enable synchronization while playback" turned off.
