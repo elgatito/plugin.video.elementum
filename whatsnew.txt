@@ -7,6 +7,19 @@
     - Source is open, so you can fork everything and contribute back.
 
 [B][COLOR red]0.1.121[/COLOR][/B] - 2026-12-23
+    - Added a Jellyfin library mirror in "General → Jellyfin": Elementum keeps a copy of its library in a folder for Jellyfin, with .strm files that play through Elementum, and tells Jellyfin what changed. Watched state is synced both ways with the chosen Jellyfin user, and Elementum notifications are shown on that user's Jellyfin clients.
+    - Added "Make Elementum available at elementum.local in the local network" to "Addon Startup → Addon Connectivity": open http://elementum.local:65220 in a browser on the same network. Off by default. Opening Elementum's address in a browser now shows the Web UI.
+    - Web UI: when an added torrent or magnet has several files, you choose them in the Web UI instead of a Kodi dialog. The Files tab of a torrent shows which files are downloaded, with a switch for each.
+    - Fixed Web UI torrent actions failing when no Kodi was connected.
+    - More questions, progress and notifications (library, trackers, torrents, providers) are shown by a connected client like the Samsung TV app. Questions about Kodi's library still go to Kodi.
+    - Elementum now uses libtorrent 1.2. On Raspberry Pi 1 and Zero (linux armv6) it needs Raspberry Pi OS 11 (Bullseye) or newer.
+    - Elementum keeps its listen port and NAT-PMP port mapping on restarts and settings reloads (ie. after a token refresh), so peers do not lose it. Fixed torrents finding no peers when the gateway did not answer NAT-PMP.
+    - Multi-season torrents: episodes with the same number in several seasons are told apart by their season folder, so the right file plays without choosing it by hand. (Thanks to @vasilky3)
+    - Lists keep their view on the next page, in a genre or a search, instead of taking the view of another Elementum menu or another add-on.
+    - Fixed Kodi's library not getting new episodes until Kodi was restarted, when Kodi was closed during a library scan or did not get Elementum's request (ie. running on another machine). The periodic library update now also runs with "Enable synchronization while playback" turned off.
+    - Fixed Elementum reloading itself after a token refresh (ie. Trakt).
+    - Fixed playback with memory storage and no download folder when Elementum starts from settings.json. (Thanks to @vasilky3)
+    - Fixed Elementum not starting from settings.json when the torrents or library folder is empty.
     - The error shown when the Subtitles folder cannot be created now names the folder and the reason. (Thanks to @srprogrammer)
 
 [B][COLOR red]0.1.120[/COLOR][/B] - 2026-12-13
