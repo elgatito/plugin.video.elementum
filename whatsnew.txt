@@ -6,6 +6,11 @@
     - It is driven by community.
     - Source is open, so you can fork everything and contribute back.
 
+[B][COLOR red]0.1.122[/COLOR][/B] - 2026-12-24
+    - Torrents are now searched with Elementum's built-in search by default ("Search torrents with": "Automatic" now means "Built-in search"), also from a Kodi on another machine. Provider add-ons like Burst are used only with "Provider add-ons" or "Both", and the Burst add-on is installed only then. On the first search Elementum offers to import the Burst add-on's settings.
+    - The built-in search shows its problems as notifications, as Burst does: no providers enabled, failed logins and requests, providers that did not answer in time and cookie sync errors. They are shown in the Kodi that started the search, also when Elementum runs on another machine.
+    - Web UI shows Elementum notifications. It is not asked questions, so they still go to Kodi.
+
 [B][COLOR red]0.1.121[/COLOR][/B] - 2026-12-23
     - Added a Jellyfin library mirror in "General → Jellyfin": Elementum keeps a copy of its library in a folder for Jellyfin, with .strm files that play through Elementum, and tells Jellyfin what changed. Watched state is synced both ways with the chosen Jellyfin user, and Elementum notifications are shown on that user's Jellyfin clients.
     - Added "Make Elementum available at elementum.local in the local network" to "Addon Startup → Addon Connectivity": open http://elementum.local:65220 in a browser on the same network. Off by default. Opening Elementum's address in a browser now shows the Web UI.
