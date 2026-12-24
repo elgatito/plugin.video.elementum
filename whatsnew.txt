@@ -14,7 +14,10 @@
     - Web UI library can be filtered by genre, country, language and watched status, and sorted by date added, last watched, title, year and rating.
     - Web UI plays TV channels of IPTV playlists (M3U), which can be added by address, file path or upload.
     - Web UI shows a TV guide (XMLTV) for these channels: what is on, what is next and the days ahead.
+    - Web UI opens the guide and a list of channels over the playing channel (hold Enter, or OK on a TV remote). A channel is opened once and closed on pause, as IPTV providers limit parallel streams.
+    - Web UI and the TV app say when Elementum is too old for them.
     - Web UI torrents show the movie or episode they were added for.
+    - Web UI shows what is new in it and in Elementum: "Settings → What's new".
     - Trakt shows progress opens faster with many watched shows, and one show that Trakt fails to return no longer breaks the whole list.
     - Fixed the forwarded port (NAT-PMP) changing every minute with VPNs that choose the port themselves (ie. ProtonVPN), so peers can keep connecting.
 
