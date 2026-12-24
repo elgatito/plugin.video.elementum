@@ -128,8 +128,8 @@ img.provider-icon {
   vertical-align: middle;
 }
 
-/* Toasts, over modals too */
-.notices {
+/* Toasts and progress of Elementum, over modals too */
+.ui-host {
   position: fixed;
   top: 1rem;
   right: 1rem;
@@ -138,6 +138,36 @@ img.provider-icon {
   max-width: calc(100% - 2rem);
 }
 
-.notices > .ui.message {
+.ui-host > .ui.message,
+.ui-host-text {
   white-space: pre-line;
+}
+
+.setting {
+  margin-bottom: 1em;
+}
+
+.setting .field {
+  margin-bottom: 0 !important;
+}
+
+.setting input[type='range'] {
+  width: 100%;
+}
+
+.subsetting {
+  padding-left: 1.5rem;
+}
+
+.setting-note {
+  color: rgba(0, 0, 0, 0.6);
+  white-space: pre-line;
+}
+
+.setting-value {
+  margin-left: 1rem;
+}
+
+.ui.modal .ui.selection.list > .item {
+  color: rgba(0, 0, 0, 0.87);
 }

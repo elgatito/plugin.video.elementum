@@ -3,6 +3,7 @@ import { Menu, Image, Modal, Form, Label, Input, Button, Dropdown } from 'semant
 import { saveRefreshRate, getRefreshRate } from '../Services/settings';
 import { automaticLanguage, getLanguageSetting, languageName, languages, saveLanguageSetting, t } from '../i18n';
 import { kodiOptions, useKodi } from '../kodi';
+import ElementumSettings from '../elementum-settings';
 import logo from '../static/logo.png';
 
 const automaticValue = 'auto';
@@ -47,6 +48,7 @@ const HeaderMenu = (): JSX.Element => {
           options={kodiOptions(kodis)}
           onChange={(_event, data) => selectKodi(String(data.value))}
         />
+        <ElementumSettings />
         <Modal trigger={<Menu.Item>{t('settings')}</Menu.Item>} closeIcon>
           <Modal.Header content={t('settings')} />
           <Modal.Content>

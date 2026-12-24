@@ -55,6 +55,13 @@ export const strings = {
   pieceNotSelected: 30758,
   automatic: 30759,
   searching: 30760,
+  ok: 30109,
+  isSet: 30891,
+  elementumSettings: 30920,
+  close: 30921,
+  filter: 30922,
+  settingsSaved: 30923,
+  discardChanges: 30924,
 } as const;
 
 export type StringKey = keyof typeof strings;
