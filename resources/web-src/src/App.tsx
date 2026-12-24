@@ -5,6 +5,7 @@ import HeaderMenu from './menu';
 import SearchBar from './search-bar';
 import TorrentList from './torrents-list';
 import TorrentInfo from './torrent-info';
+import Notices from './notices';
 import { ITorrent, StatusCode } from './dataStructure';
 import 'semantic-ui-css/semantic.min.css';
 import './style.css';
@@ -29,6 +30,7 @@ function App(): JSX.Element {
   return (
     <KodiProvider>
       <HeaderMenu />
+      <Notices />
       <div className="app">
         <SearchBar
           totalDownloadRate={torrents.reduce((rate, item) => rate + item.download_rate, 0)}

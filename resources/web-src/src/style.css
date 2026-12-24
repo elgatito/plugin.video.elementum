@@ -127,3 +127,17 @@ img.provider-icon {
 .ui.form .inline.fields .field > .selection.dropdown {
   vertical-align: middle;
 }
+
+/* Toasts, over modals too */
+.notices {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1001;
+  width: 24rem;
+  max-width: calc(100% - 2rem);
+}
+
+.notices > .ui.message {
+  white-space: pre-line;
+}
