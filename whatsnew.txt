@@ -12,6 +12,8 @@
     - Web UI torrents: the details, files, pieces, sorting, bulk actions and adding by link or file stay, in the new design. Elementum settings and the built-in search settings are there as well.
     - The refresh interval of the torrents list is not configurable any more, it is always 3 seconds.
     - Web UI library can be filtered by genre, country, language and watched status, and sorted by date added, last watched, title, year and rating.
+    - Web UI plays TV channels of IPTV playlists (M3U), which can be added by address, file path or upload.
+    - Web UI shows a TV guide (XMLTV) for these channels: what is on, what is next and the days ahead.
     - Web UI torrents show the movie or episode they were added for.
     - Trakt shows progress opens faster with many watched shows, and one show that Trakt fails to return no longer breaks the whole list.
 
