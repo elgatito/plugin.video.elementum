@@ -16,6 +16,7 @@
     - Web UI shows a TV guide (XMLTV) for these channels: what is on, what is next and the days ahead.
     - Web UI torrents show the movie or episode they were added for.
     - Trakt shows progress opens faster with many watched shows, and one show that Trakt fails to return no longer breaks the whole list.
+    - Fixed the forwarded port (NAT-PMP) changing every minute with VPNs that choose the port themselves (ie. ProtonVPN), so peers can keep connecting.
 
 [B][COLOR red]0.1.122[/COLOR][/B] - 2026-12-24
     - Torrents are now searched with Elementum's built-in search by default ("Search torrents with": "Automatic" now means "Built-in search"), also from a Kodi on another machine. Provider add-ons like Burst are used only with "Provider add-ons" or "Both", and the Burst add-on is installed only then. On the first search Elementum offers to import the Burst add-on's settings.
