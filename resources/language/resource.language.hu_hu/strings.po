@@ -3099,3 +3099,23 @@ msgstr "Sikertelen kérés: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Nem válaszolt időben: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Elementum beállításai"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Bezárás"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Szűrés"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Beállítások mentve"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Bezárja a módosítások mentése nélkül?"

@@ -3101,3 +3101,23 @@ msgstr "Begäran misslyckades: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Inget svar i tid: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Elementum-inställningar"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Stäng"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Filtrera"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Inställningarna sparade"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Stäng utan att spara ändringarna?"

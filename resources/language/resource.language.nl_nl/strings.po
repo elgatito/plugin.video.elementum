@@ -3098,3 +3098,23 @@ msgstr "Verzoek mislukt: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Geen antwoord op tijd: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Elementum-instellingen"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Sluiten"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Filteren"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Instellingen opgeslagen"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Sluiten zonder de wijzigingen op te slaan?"

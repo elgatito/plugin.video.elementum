@@ -3098,3 +3098,23 @@ msgstr "Error en la solicitud: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Sin respuesta a tiempo: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Ajustes de Elementum"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Cerrar"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Filtrar"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Ajustes guardados"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "¿Cerrar sin guardar los cambios?"

@@ -3101,3 +3101,23 @@ msgstr "Cerere eșuată: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Niciun răspuns la timp: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Setări Elementum"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Închide"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Filtrează"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Setări salvate"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Închideți fără a salva modificările?"

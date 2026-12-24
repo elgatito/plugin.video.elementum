@@ -3098,3 +3098,23 @@ msgstr "Помилка запиту: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Немає відповіді вчасно: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Налаштування Elementum"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Закрити"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Фільтр"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Налаштування збережено"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Закрити без збереження змін?"

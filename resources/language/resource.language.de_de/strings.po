@@ -3101,3 +3101,23 @@ msgstr "Anfrage fehlgeschlagen: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Keine Antwort rechtzeitig: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Elementum-Einstellungen"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Schließen"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Filter"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Einstellungen gespeichert"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Ohne Speichern der Änderungen schließen?"

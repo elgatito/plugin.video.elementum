@@ -3097,3 +3097,23 @@ msgstr "Pyyntö epäonnistui: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Ei vastausta ajoissa: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Elementumin asetukset"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Sulje"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Suodata"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Asetukset tallennettu"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Suljetaanko tallentamatta muutoksia?"

@@ -3115,3 +3115,23 @@ msgstr "Zahtjev nije uspio: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Nema odgovora na vrijeme: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Postavke Elementuma"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Zatvori"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Filtar"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Postavke spremljene"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Zatvoriti bez spremanja promjena?"

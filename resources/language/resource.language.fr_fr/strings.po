@@ -3107,3 +3107,23 @@ msgstr "Échec de la requête : %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Pas de réponse à temps : %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Paramètres d'Elementum"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Fermer"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Filtrer"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Paramètres enregistrés"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Fermer sans enregistrer les modifications ?"

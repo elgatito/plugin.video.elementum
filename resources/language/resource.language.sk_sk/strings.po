@@ -3098,3 +3098,23 @@ msgstr "Požiadavka zlyhala: %s"
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr "Žiadna odpoveď včas: %s"
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr "Nastavenia Elementum"
+
+msgctxt "#30921"
+msgid "Close"
+msgstr "Zavrieť"
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr "Filtrovať"
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr "Nastavenia uložené"
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr "Zavrieť bez uloženia zmien?"

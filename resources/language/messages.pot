@@ -3111,3 +3111,23 @@ msgstr ""
 msgctxt "#30919"
 msgid "No answer in time: %s"
 msgstr ""
+
+msgctxt "#30920"
+msgid "Elementum settings"
+msgstr ""
+
+msgctxt "#30921"
+msgid "Close"
+msgstr ""
+
+msgctxt "#30922"
+msgid "Filter"
+msgstr ""
+
+msgctxt "#30923"
+msgid "Settings saved"
+msgstr ""
+
+msgctxt "#30924"
+msgid "Close without saving the changes?"
+msgstr ""
