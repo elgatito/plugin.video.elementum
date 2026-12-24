@@ -11,6 +11,7 @@
     - Web UI can add to and remove from the library, the watchlist and the collection, and mark as watched.
     - Web UI torrents: the details, files, pieces, sorting, bulk actions and adding by link or file stay, in the new design. Elementum settings and the built-in search settings are there as well.
     - The refresh interval of the torrents list is not configurable any more, it is always 3 seconds.
+    - Trakt shows progress opens faster with many watched shows, and one show that Trakt fails to return no longer breaks the whole list.
 
 [B][COLOR red]0.1.122[/COLOR][/B] - 2026-12-24
     - Torrents are now searched with Elementum's built-in search by default ("Search torrents with": "Automatic" now means "Built-in search"), also from a Kodi on another machine. Provider add-ons like Burst are used only with "Provider add-ons" or "Both", and the Burst add-on is installed only then. On the first search Elementum offers to import the Burst add-on's settings.
