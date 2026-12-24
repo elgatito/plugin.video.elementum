@@ -3083,3 +3083,19 @@ msgstr "Jellyfin felhasználó a megtekintési állapot szinkronizálásához (�
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Az Elementum elérhetővé tétele az elementum.local címen a helyi hálózaton"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Nincs engedélyezett szolgáltató"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Sikertelen bejelentkezés: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Sikertelen kérés: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Nem válaszolt időben: %s"

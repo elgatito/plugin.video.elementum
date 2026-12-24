@@ -3082,3 +3082,19 @@ msgstr "Jellyfin-gebruiker om de bekeken-status mee te synchroniseren (leeg: eer
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Elementum beschikbaar maken op elementum.local in het lokale netwerk"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Geen providers ingeschakeld"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Inloggen mislukt: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Verzoek mislukt: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Geen antwoord op tijd: %s"

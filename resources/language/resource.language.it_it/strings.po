@@ -3082,3 +3082,19 @@ msgstr "Utente Jellyfin con cui sincronizzare lo stato di visione (vuoto: primo 
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Rendi Elementum disponibile su elementum.local nella rete locale"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Nessun provider attivato"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Accesso non riuscito: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Richiesta non riuscita: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Nessuna risposta in tempo: %s"

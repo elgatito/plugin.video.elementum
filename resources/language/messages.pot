@@ -3095,3 +3095,19 @@ msgstr ""
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr ""
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr ""
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr ""
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr ""
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr ""

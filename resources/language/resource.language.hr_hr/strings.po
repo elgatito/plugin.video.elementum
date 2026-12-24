@@ -3099,3 +3099,19 @@ msgstr "Jellyfin korisnik za usklađivanje statusa gledanja (prazno: prvi admini
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Učini Elementum dostupnim na elementum.local u lokalnoj mreži"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Nema omogućenih pružatelja"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Prijava nije uspjela: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Zahtjev nije uspio: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Nema odgovora na vrijeme: %s"

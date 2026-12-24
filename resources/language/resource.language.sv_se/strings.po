@@ -3085,3 +3085,19 @@ msgstr "Jellyfin-användare att synkronisera sett-status med (tom: första admin
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Gör Elementum tillgängligt på elementum.local i det lokala nätverket"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Inga leverantörer aktiverade"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Inloggningen misslyckades: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Begäran misslyckades: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Inget svar i tid: %s"

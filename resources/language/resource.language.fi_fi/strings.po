@@ -3081,3 +3081,19 @@ msgstr "Jellyfin-käyttäjä, jonka katselutila synkronoidaan (tyhjä: ensimmäi
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Tee Elementum saatavaksi lähiverkossa osoitteessa elementum.local"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Palveluntarjoajia ei ole otettu käyttöön"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Kirjautuminen epäonnistui: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Pyyntö epäonnistui: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Ei vastausta ajoissa: %s"

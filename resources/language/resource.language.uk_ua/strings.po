@@ -3082,3 +3082,19 @@ msgstr "Користувач Jellyfin для синхронізації пере
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Зробити Elementum доступним за адресою elementum.local у локальній мережі"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Немає увімкнених провайдерів"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Не вдалося увійти: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Помилка запиту: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Немає відповіді вчасно: %s"

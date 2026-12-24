@@ -3082,3 +3082,19 @@ msgstr "Používateľ Jellyfin na synchronizáciu stavu pozretia (prázdne: prv�
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Sprístupniť Elementum na adrese elementum.local v lokálnej sieti"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Nie sú povolení žiadni poskytovatelia"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Prihlásenie zlyhalo: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Požiadavka zlyhala: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Žiadna odpoveď včas: %s"

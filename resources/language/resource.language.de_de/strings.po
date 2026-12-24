@@ -3085,3 +3085,19 @@ msgstr "Jellyfin-Benutzer für den Abgleich des Gesehen-Status (leer: erster Adm
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Elementum im lokalen Netzwerk unter elementum.local bereitstellen"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Keine Anbieter aktiviert"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Anmeldung fehlgeschlagen: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Anfrage fehlgeschlagen: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Keine Antwort rechtzeitig: %s"

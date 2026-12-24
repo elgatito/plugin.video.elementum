@@ -3099,3 +3099,19 @@ msgstr "Uporabnik Jellyfin za usklajevanje stanja ogledanega (prazno: prvi skrbn
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Omogoči dostop do Elementuma na naslovu elementum.local v lokalnem omrežju"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Noben ponudnik ni omogočen"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Prijava ni uspela: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Zahteva ni uspela: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Ni odgovora pravočasno: %s"

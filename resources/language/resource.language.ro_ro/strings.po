@@ -3085,3 +3085,19 @@ msgstr "Utilizatorul Jellyfin cu care se sincronizează starea vizionării (gol:
 msgctxt "#30915"
 msgid "Make Elementum available at elementum.local in the local network"
 msgstr "Fă Elementum disponibil la elementum.local în rețeaua locală"
+
+msgctxt "#30916"
+msgid "No providers enabled"
+msgstr "Niciun furnizor activat"
+
+msgctxt "#30917"
+msgid "Login failed: %s"
+msgstr "Autentificare eșuată: %s"
+
+msgctxt "#30918"
+msgid "Request failed: %s"
+msgstr "Cerere eșuată: %s"
+
+msgctxt "#30919"
+msgid "No answer in time: %s"
+msgstr "Niciun răspuns la timp: %s"
