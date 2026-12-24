@@ -5,7 +5,6 @@
 .gitmodules       export-ignore
 .gitlab-ci.yml    export-ignore
 scripts           export-ignore
-resources/web-src export-ignore
 Makefile          export-ignore
 release.sh        export-ignore
 requirements.txt  export-ignore

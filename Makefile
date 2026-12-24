@@ -46,7 +46,7 @@ help:
 	@echo "Development:"
 	@echo "  deps                 Download platform_detect into resources/site-packages"
 	@echo "  locales              Regenerate and merge translation files"
-	@echo "  web                  Install deps, lint and build Web UI into resources/web (commit the result)"
+	@echo "  web                  Build Web UI from the elementum-tv checkout (WEB_SRC) into resources/web (commit the result)"
 	@echo
 	@echo "Cleanup:"
 	@echo "  clean                Remove all zips and staging dirs"
@@ -138,8 +138,13 @@ deps:
 	rm master.zip
 
 # Same steps as CI's Web UI job
+# Web UI is the browser build of https://github.com/ElementumOrg/elementum-tv; ref.txt is the commit it was built from.
+WEB_SRC ?= $(firstword $(wildcard ../elementum-tv ../elementum-tizen))
 web:
-	cd resources/web-src && npm ci && npm run lint && npm run build
+	@test -f "$(WEB_SRC)/package.json" || (echo "Clone ElementumOrg/elementum-tv next to this folder or set WEB_SRC"; exit 1)
+	cd "$(WEB_SRC)" && npm ci && npm run typecheck && npm run build:web
+	rm -rf resources/web && cp -r "$(WEB_SRC)/dist-web" resources/web
+	git -C "$(WEB_SRC)" describe --always --dirty --abbrev=40 --exclude '*' > resources/web/ref.txt
 
 locales:
 	scripts/xgettext_merge.sh

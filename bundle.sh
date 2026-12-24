@@ -7,7 +7,7 @@ PLATFORM=""
 SUFFIX=""
 TARGET=""
 
-ZIPIGNORE=(-x "${ADDON}/web-src" -x "${ADDON}/.*" -x "${ADDON}/.git" -x "${ADDON}/resources/web-src/*" -x "${ADDON}/*.sh" -x "${ADDON}/*.zip" -x "${ADDON}/*.pyc")
+ZIPIGNORE=(-x "${ADDON}/.*" -x "${ADDON}/.git" -x "${ADDON}/*.sh" -x "${ADDON}/*.zip" -x "${ADDON}/*.pyc")
 
 PWD=$(pwd)
 VERSION=$(git describe --tags)
