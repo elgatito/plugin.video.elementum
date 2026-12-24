@@ -9,7 +9,9 @@
 [B][COLOR red]0.1.122[/COLOR][/B] - 2026-12-24
     - Torrents are now searched with Elementum's built-in search by default ("Search torrents with": "Automatic" now means "Built-in search"), also from a Kodi on another machine. Provider add-ons like Burst are used only with "Provider add-ons" or "Both", and the Burst add-on is installed only then. On the first search Elementum offers to import the Burst add-on's settings.
     - The built-in search shows its problems as notifications, as Burst does: no providers enabled, failed logins and requests, providers that did not answer in time and cookie sync errors. They are shown in the Kodi that started the search, also when Elementum runs on another machine.
-    - Web UI shows Elementum notifications. It is not asked questions, so they still go to Kodi.
+    - Added "Elementum settings" to the Web UI: all add-on settings, saved where Elementum reads them (Kodi or settings.json) with a single reload, and the settings buttons (ie. Trakt authorization, network interface, clearing the cache). Passwords and API keys are never sent to the browser.
+    - Web UI shows Elementum's questions, lists, progress and notifications: the ones of actions started in the Web UI, and all of them when no Kodi is connected. Other questions still go to Kodi.
+    - Language, network interface and Trakt list choices from the settings are now saved where Elementum reads its settings, also when chosen in a Kodi on another machine.
     - Fixed torrents staying at 0% with no peers on Android 11 and newer (ie. NVIDIA Shield) since 0.1.121. (Thanks to @eugenebnd)
 
 [B][COLOR red]0.1.121[/COLOR][/B] - 2026-12-23
