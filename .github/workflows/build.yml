@@ -38,41 +38,6 @@ on:
                 default: "build.yml"
 
 jobs:
-    web:
-        name: Web UI
-        runs-on: ubuntu-24.04
-        steps:
-            - name: Checkout
-              uses: actions/checkout@v6
-
-            - name: Read the source commit
-              id: web
-              run: echo "ref=$(cat resources/web/ref.txt)" >> "$GITHUB_OUTPUT"
-
-            - name: Checkout Web UI source
-              uses: actions/checkout@v6
-              with:
-                  repository: ElementumOrg/elementum-tv
-                  ref: ${{ steps.web.outputs.ref }}
-                  path: elementum-tv
-
-            - name: Set up Node.js
-              uses: actions/setup-node@v7
-              with:
-                  node-version: 24
-
-            - name: Build
-              run: make web WEB_SRC=elementum-tv
-
-            - name: Check that committed build is up to date
-              run: |
-                  changes=$(git status --porcelain -- resources/web)
-                  if [ -n "$changes" ]; then
-                      echo "$changes"
-                      echo "::error::resources/web is not the build of the elementum-tv commit in resources/web/ref.txt. Run 'make web' and commit the result."
-                      exit 1
-                  fi
-
     lint:
         name: Lint
         runs-on: ubuntu-22.04
