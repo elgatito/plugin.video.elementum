@@ -6,6 +6,15 @@
     - It is driven by community.
     - Source is open, so you can fork everything and contribute back.
 
+[B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-29
+    - Pages of the add-on open faster in Kodi.
+    - Lists of movies and shows you opened before show up at once, also when their saved copy has expired: it is refreshed in the background, so you see the changes the next time you open the list.
+    - Web UI and the TV app: the watchlists and "Next up" on the home page load faster. The first time after this update "Next up" can take longer.
+    - Fixed the Trakt movie watchlist, collection and lists staying empty for a while after a failed request to Trakt.
+    - Fixed marking a special (season 0) as watched or unwatched on Trakt, which did it for the whole show.
+    - Fixed Trakt calendars: movies in random order and sometimes missing, "hide watched" hiding what was not watched, and "mark as watched" marking another episode.
+    - Fixed changes to a Trakt list not showing for days in its shows after opening its movies, and the other way round.
+
 [B][COLOR red]0.1.124[/COLOR][/B] - 2026-12-29
     - Fixed buffering staying at 98-99% for up to a minute while many seeds are connected, mostly for the next episode of a season pack with memory storage. (Thanks to @KieranDevvs)
     - Memory storage: fixed crashes and pieces that never finished downloading once the memory is full, mostly after seeking, and healthy peers being banned for corrupt data. (Thanks to @KieranDevvs)
