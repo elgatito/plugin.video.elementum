@@ -20,6 +20,14 @@
     - Web UI: Elementum settings are easier to read, with what each category holds, a panel for every section and switches for on and off.
     - Web UI: the list of channels over the playing channel shows the programme on its own line, so a long channel name no longer hides it.
     - Web UI: new "Settings → Storage" shows the disk usage and the leftover files in the download folder, which belong to no torrent in Elementum, and deletes the chosen ones. It needs no Kodi.
+    - Web UI: a click on a leftover video or audio file plays it in the browser, or offers it as a download.
+    - Web UI and the TV app: new advanced search, by title, years, genres, countries, languages and cast.
+    - Web UI and the TV app: new lists "Most Voted", "Random" and "IMDB Top 250", and Trakt's calendars, yours and those of everyone.
+    - Web UI and the TV app: a torrent can be re-checked, and assigned to a movie, a season or an episode.
+    - Web UI: new "Torrents → Torrents history" to download or play earlier torrents again. It needs no Kodi.
+    - Web UI does not show the settings buttons "Diagnose providers" and "Remove duplicates" when no Kodi is connected, as they work on Kodi itself.
+    - "IMDB Top 250" shows the right movies again. The TMDB list it used now has other movies, so it is taken from Trakt.
+    - Adding a torrent that Elementum already has no longer forgets the movie or episode it is for.
     - Leftover files are listed only after Elementum loaded its torrents, so their files are not offered for deletion right after the start. Elementum's own folders inside the download folder are not listed either.
     - Fixed "Status", library update, tracker synchronization and tracker deauthorization in the Elementum settings of the Web UI doing nothing without Kodi.
     - Web UI: new "Settings → Support" with links to the documentation and to reporting an issue, and a button that uploads the log and shows a link to add to the issue.
