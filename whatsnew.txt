@@ -6,6 +6,17 @@
     - It is driven by community.
     - Source is open, so you can fork everything and contribute back.
 
+[B][COLOR red]0.1.124[/COLOR][/B] - 2026-12-29
+    - Fixed buffering staying at 98-99% for up to a minute while many seeds are connected, mostly for the next episode of a season pack with memory storage. (Thanks to @KieranDevvs)
+    - Cancelling the buffering works at once, also when Kodi is slow to answer, and while waiting for the metadata of a magnet or unpacking a RAR archive. (Thanks to @KieranDevvs)
+    - After cancelling an episode Kodi no longer starts to buffer the next one: its video playlist is cleared, unless something is playing. (Thanks to @KieranDevvs)
+    - Web UI and the TV app ask Elementum's playback questions on the device that plays, as Kodi does: use a torrent Elementum already has, continue from where you stopped, and keep downloading or delete the files after stopping.
+    - Web UI and the TV app ask before adding a movie or show that was removed from the library, and offer to import the Burst add-on's settings on the first search. Back on a yes/no question means No.
+    - The language chosen in the Web UI or the TV app is now kept by Elementum and used by all apps connected to it, so it no longer switches back by itself.
+    - Web UI: choose the tracker (Trakt, Simkl, MDBList, Scrob) next to linking its account.
+    - Web UI: Elementum settings are easier to read, with what each category holds, a panel for every section and switches for on and off.
+    - Web UI: the list of channels over the playing channel shows the programme on its own line, so a long channel name no longer hides it.
+
 [B][COLOR red]0.1.123[/COLOR][/B] - 2026-12-24
     - New Web UI, shared with the Samsung and LG TV app: browse movies, shows and lists (as posters or as a list), search, see details, seasons, actors and images, and play in the browser or in a chosen Kodi. It fits phones too.
     - Web UI can add to and remove from the library, the watchlist and the collection, and mark as watched.
