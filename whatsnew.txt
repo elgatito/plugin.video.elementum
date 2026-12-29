@@ -19,6 +19,9 @@
     - Web UI: choose the tracker (Trakt, Simkl, MDBList, Scrob) next to linking its account.
     - Web UI: Elementum settings are easier to read, with what each category holds, a panel for every section and switches for on and off.
     - Web UI: the list of channels over the playing channel shows the programme on its own line, so a long channel name no longer hides it.
+    - Web UI: new "Settings → Support" with links to the documentation and to reporting an issue, and a button that uploads the log and shows a link to add to the issue.
+    - Fixed the log upload being empty without Kodi (it now has Elementum's own log, when it runs with -logPath, as in Docker) and when a login for remote connections is set.
+    - The debug log (/debug/bundle) no longer contains the login and password for remote connections. If you shared such a log, change the password.
 
 [B][COLOR red]0.1.123[/COLOR][/B] - 2026-12-24
     - New Web UI, shared with the Samsung and LG TV app: browse movies, shows and lists (as posters or as a list), search, see details, seasons, actors and images, and play in the browser or in a chosen Kodi. It fits phones too.
