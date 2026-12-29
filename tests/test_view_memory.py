@@ -95,5 +95,27 @@ class ViewMemory(unittest.TestCase):
         self.assertEqual(props, {"elementum.view.movies": "500"})
 
 
+class DirectoryLifecycle(unittest.TestCase):
+    def test_playback_records_original_folder(self):
+        from unittest.mock import patch
+        events = []
+        origin = "plugin://plugin.video.elementum/show/1/episodes"
+        with patch.object(nav, "_directory_event", side_effect=lambda *args: events.append(args)), \
+                patch.object(nav.xbmc, "getInfoLabel", return_value=origin), \
+                patch.object(nav, "_run", return_value=nav._PLAYBACK_RESOLVED):
+            nav.run()
+        self.assertEqual(events[1], ("DirectoryFinished", events[0][1], origin))
+
+    def test_error_releases_load(self):
+        from unittest.mock import patch
+        events = []
+        with patch.object(nav, "_directory_event", side_effect=lambda *args: events.append(args)), \
+                patch.object(nav, "_run", side_effect=ValueError("broken listing")):
+            with self.assertRaises(ValueError):
+                nav.run()
+        self.assertEqual([event[0] for event in events], ["DirectoryStarted", "DirectoryFinished"])
+        self.assertEqual(events[0][1], events[1][1])
+
+
 if __name__ == "__main__":
     unittest.main(argv=sys.argv[:1])  # sys.argv now holds the plugin handle
