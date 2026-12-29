@@ -3131,3 +3131,7 @@ msgstr ""
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr ""
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr ""

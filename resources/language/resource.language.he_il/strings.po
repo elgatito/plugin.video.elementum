@@ -3122,3 +3122,7 @@ msgstr "ההגדרות נשמרו"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "לסגור בלי לשמור את השינויים?"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "אימות אישורים של טראקרים ב-HTTPS"

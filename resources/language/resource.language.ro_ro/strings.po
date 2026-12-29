@@ -3121,3 +3121,7 @@ msgstr "Setări salvate"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "Închideți fără a salva modificările?"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "Verifică certificatele trackerelor HTTPS"

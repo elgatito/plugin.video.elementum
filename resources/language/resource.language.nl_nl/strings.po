@@ -3118,3 +3118,7 @@ msgstr "Instellingen opgeslagen"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "Sluiten zonder de wijzigingen op te slaan?"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "Certificaten van HTTPS-trackers controleren"

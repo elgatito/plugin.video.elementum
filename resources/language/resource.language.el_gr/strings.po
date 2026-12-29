@@ -3121,3 +3121,7 @@ msgstr "Οι ρυθμίσεις αποθηκεύτηκαν"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "Κλείσιμο χωρίς αποθήκευση των αλλαγών;"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "Επαλήθευση πιστοποιητικών των HTTPS tracker"

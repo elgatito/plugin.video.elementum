@@ -3121,3 +3121,7 @@ msgstr "Inställningarna sparade"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "Stäng utan att spara ändringarna?"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "Kontrollera certifikat för HTTPS-spårare"

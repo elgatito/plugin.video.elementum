@@ -3118,3 +3118,7 @@ msgstr "Nastavenia uložené"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "Zavrieť bez uloženia zmien?"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "Overovať certifikáty HTTPS trackerov"

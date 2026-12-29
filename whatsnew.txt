@@ -9,6 +9,7 @@
 [B][COLOR red]0.1.124[/COLOR][/B] - 2026-12-29
     - Fixed buffering staying at 98-99% for up to a minute while many seeds are connected, mostly for the next episode of a season pack with memory storage. (Thanks to @KieranDevvs)
     - Memory storage: fixed crashes and pieces that never finished downloading once the memory is full, mostly after seeking, and healthy peers being banned for corrupt data. (Thanks to @KieranDevvs)
+    - Fixed HTTPS trackers not working on Linux (LibreELEC, CoreELEC) since 0.1.121, so torrents with only such trackers did not start. Their certificates are not validated, as before 0.1.121; a new setting in the BitTorrent category enables it.
     - Cancelling the buffering works at once, also when Kodi is slow to answer, and while waiting for the metadata of a magnet or unpacking a RAR archive. (Thanks to @KieranDevvs)
     - After cancelling an episode Kodi no longer starts to buffer the next one: its video playlist is cleared, unless something is playing. (Thanks to @KieranDevvs)
     - Web UI and the TV app ask Elementum's playback questions on the device that plays, as Kodi does: use a torrent Elementum already has, continue from where you stopped, and keep downloading or delete the files after stopping.

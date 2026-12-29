@@ -3119,3 +3119,7 @@ msgstr "Beállítások mentve"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "Bezárja a módosítások mentése nélkül?"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "HTTPS trackerek tanúsítványainak ellenőrzése"

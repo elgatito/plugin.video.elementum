@@ -3135,3 +3135,7 @@ msgstr "Postavke spremljene"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "Zatvoriti bez spremanja promjena?"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "Provjeri certifikate HTTPS pratitelja"

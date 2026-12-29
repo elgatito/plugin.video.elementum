@@ -3118,3 +3118,7 @@ msgstr "Налаштування збережено"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "Закрити без збереження змін?"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "Перевіряти сертифікати HTTPS-трекерів"

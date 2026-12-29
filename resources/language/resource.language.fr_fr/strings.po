@@ -3127,3 +3127,7 @@ msgstr "Paramètres enregistrés"
 msgctxt "#30924"
 msgid "Close without saving the changes?"
 msgstr "Fermer sans enregistrer les modifications ?"
+
+msgctxt "#30925"
+msgid "Validate certificates of HTTPS trackers"
+msgstr "Vérifier les certificats des trackers HTTPS"
