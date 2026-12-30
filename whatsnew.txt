@@ -21,24 +21,33 @@
     - The first sync after this update unmarks nothing: what is still watched in Kodi is sent to the tracker once more, so mark it as unwatched after that sync.
     - A change of the watched state made in Kodi counts when it is still there after 10 seconds, so refreshing an item in Kodi, which resets it, no longer marks it as unwatched on the tracker.
     - A change of the watched state is kept and sent later if Kodi or the tracker can't be reached.
+    - If Kodi loses most of its watched states at once, Elementum restores them instead of removing them from the tracker.
     - Fixed marking a whole season or show as watched or unwatched not changing the Kodi library.
     - Fixed requests to Kodi failing now and then while it reports changes, mostly during an update of its library.
     - Fixed shows refreshed in Kodi missing in Elementum's library until its next full update.
+    - Fixed a change to a movie in Kodi, or its removal, sometimes being applied to a show or episode: they can have the same ID in Kodi.
     - Fixed messages asking to authorize a tracker again (Trakt, Simkl, MDBList, Scrob) that is linked, but not the one chosen in the settings.
-    - Elementum writes its own log file, elementum.log, also when it runs without Kodi: in the "elementum_logs" folder of Kodi's temporary folder, or in "logs" next to its settings without Kodi. The folder can be changed in the Advanced category. A new file starts at 10 MB, and the last two are kept.
+    - Elementum writes its own log file, elementum.log, also when it runs without Kodi: in the "elementum_logs" folder of Kodi's temporary folder, or in "logs" next to its settings without Kodi. The folder can be changed in the Advanced category. A new file starts at 10 MB, and the last two are kept. After a crash, its reason is added at the next start.
     - Uploading a log: choose Elementum's own log or Kodi's, in the add-on settings, the Web UI and the TV app. Long logs are cut to their end instead of failing, API keys, tokens and passwords are hidden, and a failed upload shows a message.
     - Moving finished downloads: files are moved as soon as they are downloaded, and the torrent stays in Elementum and keeps seeding from the new folder. Before, it was moved only after seeding and removed. Only playing or reading the torrent's files holds up the move.
     - A moved torrent leaves the list when a seeding limit is reached. Its files in the folder for finished downloads are never deleted together with the torrent.
-    - Moving finished downloads no longer overwrites a file with the same name, deletes files of another torrent, or leaves half a file when copying to another disk fails.
+    - Moving finished downloads no longer overwrites a file with the same name, deletes files of another torrent, or leaves half a file when copying to another disk fails. A copy starts only if there is enough free space.
+    - Of a RAR archive only the unpacked video is moved. The archive stays in the download folder and keeps seeding, before it was deleted.
+    - If a moved file is not there when Elementum starts, for example because its disk is not connected, the torrent stays paused instead of downloading the file again.
+    - Folders for finished downloads that are inside the download folder are no longer listed as leftover files.
     - Seeking to a part of a video that is not downloaded yet takes about half the time, unless the memory storage is used.
     - Fixed files that were not selected being downloaded in torrents with more than 500 files.
     - Fixed videos unpacked from RAR archives not being playable.
     - Fixed a torrent added again right after its removal being removed too, and a crash during playback.
+    - Fixed endless reading of a video after its torrent was removed, which kept the processor busy.
+    - Fixed torrents being checked anew after a crash of Elementum while it was saving their state.
+    - Fixed broken characters in long names of torrents, mostly not in English, in the download progress.
     - Fixed shows staying without episodes in Elementum's library after an update of the Kodi library.
     - Fixed a movie removed from the library not being restored when Kodi has it again.
     - Fixed search results sometimes getting the content of another .torrent file.
     - Fixed the setting "Cache downloaded torrent files after search" doing nothing.
-    - Fixed crashes on malformed torrents and magnets and when reading saved lists, and memory that was not freed after playback.
+    - Fixed requests waiting forever for a server that does not answer.
+    - Fixed crashes on malformed torrents and magnets, on empty entries in Trakt lists, when reading saved lists and when episodes are removed in Kodi, and memory that was not freed after playback.
 
 [B][COLOR red]0.1.124[/COLOR][/B] - 2026-12-29
     - Fixed buffering staying at 98-99% for up to a minute while many seeds are connected, mostly for the next episode of a season pack with memory storage. (Thanks to @KieranDevvs)
