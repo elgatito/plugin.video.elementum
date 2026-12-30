@@ -72,6 +72,7 @@
     - Fixed the setting "Cache downloaded torrent files after search" doing nothing.
     - Fixed requests waiting forever for a server that does not answer.
     - Fixed crashes on malformed torrents and magnets, on empty entries in Trakt lists, when reading saved lists and when episodes are removed in Kodi, and memory that was not freed after playback.
+    - Fixed the 32-bit version of Elementum being installed on some 64-bit Android boxes, and "linux_armv7_softfp" chosen as the application platform type installing another version.
 
 [B][COLOR red]0.1.124[/COLOR][/B] - 2026-12-29
     - Fixed buffering staying at 98-99% for up to a minute while many seeds are connected, mostly for the next episode of a season pack with memory storage. (Thanks to @KieranDevvs)
