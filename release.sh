@@ -1,28 +1,21 @@
 #!/bin/bash
 
-set -e
+set -eo pipefail
 set -x
 
 TAG=$(git describe --tags)
 
 # git checkout master
 
-rm -rf plugin.video.elementum
-
-# Get Elementum binaries
-wget https://github.com/elgatito/elementum-binaries/archive/master.zip && \
-unzip master.zip && \
-mv elementum-binaries-master/* resources/bin/ && \
-rm -rf elementum-binaries-master && \
-rm master.zip
-
-# Get platform_detect library
-wget https://github.com/ElementumOrg/platform_detect/archive/master.zip && \
-unzip master.zip && \
-cp -rf platform_detect-master/python resources/site-packages/platform_detect && \
-cp -rf platform_detect-master/libraries resources/site-packages/platform_detect/ && \
-rm -rf platform_detect-master && \
-rm master.zip
+# Get latest Elementum binaries, from the elementum build next to this one if it has them, to save the download
+BINARIES=https://github.com/elgatito/elementum-binaries
+LOCAL=../elementum/binaries
+if [[ $(git ls-remote $BINARIES refs/heads/master | cut -f1) == $(git -C $LOCAL rev-parse HEAD) ]]
+then
+	git -C $LOCAL archive HEAD | tar -x -C resources/bin
+else
+	wget -nv -O- $BINARIES/archive/master.tar.gz | tar -xz --strip-components=1 -C resources/bin
+fi
 
 sudo -S true
 
@@ -33,8 +26,10 @@ pip3 install -r requirements.txt
 python3 -m flake8
 ./scripts/xgettext.sh
 
-# Compile zip artifacts
+# Get platform_detect library
 make deps
+
+# Compile zip artifacts
 make
 make zipfiles
 
