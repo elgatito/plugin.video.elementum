@@ -67,6 +67,10 @@
     - Fixed searching for a wrong episode with both the built-in search and provider add-ons, in seasons that don't start with episode 1.
     - Fixed web seeds and some tracker addresses getting lost, and equal search results coming in another order each time.
     - A search no longer waits for a provider add-on that can't be started.
+    - The built-in search is faster: a site gets all its main queries at once, and of sites with a page for each torrent only the pages of the best results are opened.
+    - When the time of a built-in search is up, what the slow sites have found so far is shown too.
+    - Fixed a crash when searching for a movie or show without IDs of other sites on TMDB.
+    - Fixed titles like "Scream", "Camelot" or "Tsunami" making a torrent look like a screener, a cam or a telesync recording.
     - Lists open faster while other data is being saved, and starting a video no longer rebuilds the whole torrent history.
     - Searching subtitles is faster when there are many, and for local videos it finds those made for exactly that file.
     - Fixed error pages being saved as subtitles.
@@ -88,6 +92,10 @@
     - Fixed search results sometimes getting the content of another .torrent file.
     - Fixed the setting "Cache downloaded torrent files after search" doing nothing.
     - Fixed requests waiting forever for a server that does not answer.
+    - Elementum checks the certificates of the services it uses, like Trakt, Simkl, MDBList, TMDB, OpenSubtitles and GitHub, so nobody on the way can read your logins or change the answers. It also works on old devices and with a wrong date after the start. Your own Scrob server needs a valid certificate too if you use it with https and a host name.
+    - Internal DNS: a blocked address of a site no longer holds up the connection, the next one is tried after 0.3 seconds. Fixed the list of OpenNIC servers and IPv6 addresses never being used.
+    - Kodi's check for updates in Elementum's repository is faster, and an add-on that can't be read for a moment no longer disappears from it. Fixed its missing images and changelogs.
+    - Fixed Elementum not stopping while a video or another long request was open.
     - Fixed crashes on malformed torrents and magnets, on empty entries in Trakt lists, when reading saved lists and when episodes are removed in Kodi, and memory that was not freed after playback.
     - Fixed the 32-bit version of Elementum being installed on some 64-bit Android boxes, and "linux_armv7_softfp" chosen as the application platform type installing another version.
 
