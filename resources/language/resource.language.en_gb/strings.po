@@ -3121,3 +3121,11 @@ msgstr ""
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr ""
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr ""
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr ""

@@ -3121,3 +3121,11 @@ msgstr "Suljetaanko tallentamatta muutoksia?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "Tarkista HTTPS-seurantapalvelinten varmenteet"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Lokitiedostojen polku"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "Lähetä /debug/elementum (elementum.log mukana) pastebiniin"

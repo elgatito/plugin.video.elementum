@@ -3125,3 +3125,11 @@ msgstr "Stäng utan att spara ändringarna?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "Kontrollera certifikat för HTTPS-spårare"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Loggfilsökväg"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "Överför /debug/elementum (med elementum.log) till pastebin"

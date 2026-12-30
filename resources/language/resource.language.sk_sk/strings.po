@@ -3122,3 +3122,11 @@ msgstr "Zavrieť bez uloženia zmien?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "Overovať certifikáty HTTPS trackerov"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Cesta k súborom denníka"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "Nahrať /debug/elementum (s elementum.log) na pastebin"

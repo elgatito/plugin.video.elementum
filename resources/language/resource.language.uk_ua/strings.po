@@ -3122,3 +3122,11 @@ msgstr "Закрити без збереження змін?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "Перевіряти сертифікати HTTPS-трекерів"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Тека розташування файлів журналу"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "Завантажити /debug/elementum (включно з elementum.log) на pastebin"

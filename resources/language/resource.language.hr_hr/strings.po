@@ -3139,3 +3139,11 @@ msgstr "Zatvoriti bez spremanja promjena?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "Provjeri certifikate HTTPS pratitelja"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Putanja datoteka zapisnika"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "Pošalji /debug/elementum (sa elementum.log zapisom) na pastebin"

@@ -3122,3 +3122,11 @@ msgstr "Sluiten zonder de wijzigingen op te slaan?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "Certificaten van HTTPS-trackers controleren"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Pad voor logbestanden"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "/debug/elementum (met elementum.log) uploaden naar pastebin"

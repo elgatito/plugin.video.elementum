@@ -3123,3 +3123,11 @@ msgstr "Bezárja a módosítások mentése nélkül?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "HTTPS trackerek tanúsítványainak ellenőrzése"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Naplófájlok útvonala"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "A /debug/elementum feltöltése (elementum.log fájllal) a pastebinre"

@@ -3125,3 +3125,11 @@ msgstr "Închideți fără a salva modificările?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "Verifică certificatele trackerelor HTTPS"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Calea fișierelor jurnal"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "Încarcă /debug/elementum (cu elementum.log) pe pastebin"

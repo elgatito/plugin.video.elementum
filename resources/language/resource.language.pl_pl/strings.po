@@ -3121,3 +3121,11 @@ msgstr "Zamknąć bez zapisywania zmian?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "Sprawdzaj certyfikaty trackerów HTTPS"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Ścieżka do plików dziennika"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "Prześlij /debug/elementum (z elementum.log) do pastebin"

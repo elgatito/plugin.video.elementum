@@ -490,7 +490,9 @@
         <!-- Logging -->
         <setting label="30455" type="lsep" />
         <setting id="action_cmd_paste_bundle" type="action" label="30453" action="RunPlugin(plugin://plugin.video.elementum/cmd/paste/bundle)" />
+        <setting id="action_cmd_paste_elementum" type="action" label="30927" action="RunPlugin(plugin://plugin.video.elementum/cmd/paste/elementum)" />
         <setting id="action_cmd_paste_all" type="action" label="30456" action="RunPlugin(plugin://plugin.video.elementum/cmd/paste/all)" />
+        <setting id="logs_path" type="folder" label="30926" default="special://temp/elementum_logs/" source="auto" option="writeable" />
         <setting id="log_level" type="enum" label="30634" lvalues="30635|30636|30637|30638" default="2" />
 
         <!-- TMDB -->

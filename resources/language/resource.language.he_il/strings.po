@@ -3126,3 +3126,11 @@ msgstr "לסגור בלי לשמור את השינויים?"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "אימות אישורים של טראקרים ב-HTTPS"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "נתיב קובצי היומן"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "העלה את /debug/elementum (עם elementum.log) ל-pastebin"

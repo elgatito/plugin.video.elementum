@@ -3125,3 +3125,11 @@ msgstr "Κλείσιμο χωρίς αποθήκευση των αλλαγών;"
 msgctxt "#30925"
 msgid "Validate certificates of HTTPS trackers"
 msgstr "Επαλήθευση πιστοποιητικών των HTTPS tracker"
+
+msgctxt "#30926"
+msgid "Log files path"
+msgstr "Διαδρομή των αρχείων καταγραφής"
+
+msgctxt "#30927"
+msgid "Upload /debug/elementum (with elementum.log) to pastebin"
+msgstr "Ανέβασμα του /debug/elementum (μαζί με το elementum.log) στο pastebin"
