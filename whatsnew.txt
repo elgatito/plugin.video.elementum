@@ -17,7 +17,11 @@
     - Fixed posters, logos and other images in a wrong language: an image from fanart.tv in the second language no longer replaces one in your language, and your region counts too, for example Brazil or Portugal, Mexico or Spain.
     - Fixed seasons showing the poster of the show or of another season when images from fanart.tv are used.
     - Kodi gets the 10 best images of each kind to choose from instead of all of them, which makes lists a lot smaller.
-    - Web UI and the TV app: the watchlists and "Next up" on the home page load faster. The first time after this update "Next up" can take longer.
+    - Web UI and the TV app: the watchlists on the home page load faster.
+    - "My progress" in Kodi and "Next up" in the Web UI and the TV app open much faster with Trakt when you have watched many shows: Trakt is asked for all of them together, not for each show. The saved list is refreshed after an hour instead of a day, so new episodes appear sooner.
+    - Trakt calendars and "My progress" need fewer requests to TMDB. The director and the writers of an episode can be missing there, as in the list of a season.
+    - Syncing the watched shows no longer waits until the saved copies of all these shows are refreshed.
+    - Starting an episode from a torrent with a single file no longer loads all the seasons of the show.
     - Lists saved from TMDB are used again after a restart of Elementum, instead of mostly being requested anew.
     - Lists no longer wait while the library is being refreshed, and refreshing a big library is faster.
     - Fixed the Trakt movie watchlist, collection and lists staying empty for a while after a failed request to Trakt.
