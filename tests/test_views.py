@@ -1,6 +1,8 @@
 # Run: python3 -I tests/test_views.py   (a small Kodi that keeps views like the real one)
 import os
+import sqlite3
 import sys
+import tempfile
 import types
 import unittest
 
@@ -11,9 +13,11 @@ settings = {}
 
 class Kodi(object):
     """ Shows a new address in view 50, and one it knows in the view it had. A view changes only on the next frame. """
+    window = 10025
 
     def __init__(self):
         self.path, self.type, self.view, self.saved, self.commands, self.spinner = "", "", "", {}, [], False
+        self.props = {}
 
     def open(self, path, content_type="movies"):
         self.path, self.type, self.view = path, content_type, self.saved.get(path, "50")
@@ -35,6 +39,15 @@ class Kodi(object):
     def executebuiltin(self, command):
         self.commands.append(command)
 
+    def getSkinDir(self):
+        return "skin.test"
+
+    def getProperty(self, name):
+        return self.props.get(name, "")
+
+    def setProperty(self, name, value):
+        self.props[name] = value
+
 
 def stub(name, **attrs):
     m = types.ModuleType(name)
@@ -48,11 +61,15 @@ def current_view():
 
 
 kodi = None
-stub("kodi_six", xbmc=types.SimpleNamespace(**dict((n, lambda *a, n=n: getattr(kodi, n)(*a)) for n in ("getInfoLabel", "getCondVisibility", "executebuiltin"))))
+database = ""
+logged = []
+stub("kodi_six", xbmc=types.SimpleNamespace(**dict((n, lambda *a, n=n: getattr(kodi, n)(*a)) for n in ("getInfoLabel", "getCondVisibility", "executebuiltin", "getSkinDir"))),
+     xbmcgui=types.SimpleNamespace(Window=lambda _id: kodi, getCurrentWindowId=lambda: kodi.window))
 stub("elementum").__path__ = [os.path.join(SITE, "elementum")]
 stub("elementum.addon", ADDON=types.SimpleNamespace(getSetting=lambda k: settings.get(k, "")))
-stub("elementum.util", current_view=current_view)
-from elementum.views import ViewKeeper, configured_view  # noqa: E402
+stub("elementum.logger", log=types.SimpleNamespace(debug=lambda m: logged.append(m)))
+stub("elementum.util", current_view=current_view, translatePath=lambda p: p.replace("special://database", database))
+from elementum.views import ViewKeeper, configured_view, save_view  # noqa: E402
 
 
 class Views(unittest.TestCase):
@@ -106,10 +123,10 @@ class Views(unittest.TestCase):
         kodi.choose("500")
         kodi.spinner = True
         self.look()
-        self.assertEqual(self.keeper.seen, {"movies": "50"})  # nothing can be told now
+        self.assertEqual(kodi.props, {"elementum.view.movies": "50"})  # nothing can be told now
         kodi.spinner = False
         self.look()
-        self.assertEqual(self.keeper.seen, {"movies": "500"})
+        self.assertEqual(kodi.props, {"elementum.view.movies": "500"})
 
     def test_view_before_kodi_switched_is_no_choice(self):
         self.opened("/a")
@@ -117,7 +134,7 @@ class Views(unittest.TestCase):
         kodi.open(ELEMENTUM + "/b")
         self.keeper.check()
         self.keeper.check()  # still 50, SetViewMode waits for the next frame
-        self.assertEqual(self.keeper.seen, {"movies": "500"})
+        self.assertEqual(kodi.props, {"elementum.view.movies": "500"})
 
     def test_list_changes_during_the_check(self):
         self.opened("/a")
@@ -138,7 +155,7 @@ class Views(unittest.TestCase):
         settings["viewmode_movies"] = "500"
         kodi.open("plugin://plugin.video.other/movies", "")
         self.look()
-        self.assertEqual((kodi.view, self.keeper.seen), ("50", {}))
+        self.assertEqual((kodi.view, kodi.props), ("50", {}))
 
     def test_configured_view(self):
         self.assertEqual(configured_view("movies"), "")
@@ -148,6 +165,75 @@ class Views(unittest.TestCase):
         self.assertEqual(configured_view("movies"), "54")
         settings.update({"viewmode_global_enabled": "true", "viewmode_global_id": "52"})
         self.assertEqual(configured_view("movies"), "52")
+
+
+class SaveView(unittest.TestCase):
+    """ The database is made like Kodi's (ViewDatabase.cpp) """
+
+    def setUp(self):
+        global kodi, database
+        kodi = Kodi()
+        settings.clear()
+        del logged[:]
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        database = folder.name
+        self.db = sqlite3.connect(os.path.join(database, "ViewModes6.db"))
+        self.addCleanup(self.db.close)
+        self.db.execute("CREATE TABLE view (idView integer primary key,window integer,path text,viewMode integer,sortMethod integer,sortOrder integer,sortAttributes integer,skin text)")
+        self.add("/old", 6 << 16 | 500, "skin.other")
+        self.add("/a", 2 << 16 | 500)
+        self.add("/b", 1 << 16 | 50, sort=14)
+        kodi.props["elementum.view.movies"] = "500"
+
+    def add(self, path, mode, skin="skin.test", sort=0):
+        with self.db:
+            self.db.execute("INSERT INTO view VALUES (NULL, 10025, ?, ?, ?, 1, 0, ?)", (ELEMENTUM + path + "/", mode, sort, skin))
+
+    def rows(self, path):
+        return self.db.execute("SELECT window, viewMode, sortMethod, sortOrder, sortAttributes, skin FROM view WHERE path = ?", (ELEMENTUM + path,)).fetchall()
+
+    def test_new_address(self):
+        save_view("movies", ELEMENTUM + "/a", "?page=2")
+        self.assertEqual(self.rows("/a/?page=2"), [(10025, 2 << 16 | 500, 0, 1, 0, "skin.test")])
+        save_view("movies", ELEMENTUM + "/", "")
+        self.assertEqual(len(self.rows("/")), 1)
+        self.assertEqual(logged, [])
+
+    def test_known_address_keeps_its_sorting(self):
+        save_view("movies", ELEMENTUM + "/b", "")
+        self.assertEqual(self.rows("/b/"), [(10025, 2 << 16 | 500, 14, 1, 0, "skin.test")])
+
+    def test_default_view_wins(self):
+        settings["viewmode_movies"] = "50"
+        save_view("movies", ELEMENTUM + "/c", "")
+        self.assertEqual(self.rows("/c/")[0][1], 1 << 16 | 50)
+
+    def test_refreshed_list_keeps_its_view(self):
+        kodi.open(ELEMENTUM + "/b")
+        save_view("movies", ELEMENTUM + "/b", "")
+        self.assertEqual(self.rows("/b/")[0][1], 1 << 16 | 50)
+
+    def test_nothing_to_save(self):
+        save_view("tvshows", ELEMENTUM + "/c", "")  # no view yet
+        settings["viewmode_movies"] = "55"  # no list had it, so its kind is unknown
+        save_view("movies", ELEMENTUM + "/c", "")
+        settings.clear()
+        kodi.window = 10000  # a widget
+        save_view("movies", ELEMENTUM + "/c", "")
+        self.assertEqual((self.rows("/c/"), logged), ([], []))
+
+    def test_no_database(self):
+        global database
+        database = os.path.join(database, "missing")
+        save_view("movies", ELEMENTUM + "/c", "")
+        self.assertEqual((os.path.exists(database), logged), (False, []))
+
+    def test_locked_database_does_not_stop_the_list(self):
+        self.db.execute("BEGIN EXCLUSIVE")
+        save_view("movies", ELEMENTUM + "/c", "")
+        self.db.rollback()
+        self.assertEqual((self.rows("/c/"), len(logged)), ([], 1))
 
 
 if __name__ == "__main__":
