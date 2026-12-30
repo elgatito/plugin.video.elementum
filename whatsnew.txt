@@ -17,6 +17,13 @@
     - Fixed Trakt calendars: movies in random order and sometimes missing, "hide watched" hiding what was not watched, and "mark as watched" marking another episode.
     - Fixed changes to a Trakt list not showing for days in its shows after opening its movies, and the other way round.
     - Fixed watched marks and list changes getting lost, and lists turning up empty for a while, after Trakt or TMDB answered that there were too many requests.
+    - Elementum keeps the watched state of movies and episodes itself, and Kodi and the tracker (Trakt, Simkl, MDBList, Scrob) follow it. What you mark as unwatched on the tracker becomes unwatched in Kodi and no longer comes back as watched, also if Kodi was off at that time.
+    - The first sync after this update unmarks nothing: what is still watched in Kodi is sent to the tracker once more, so mark it as unwatched after that sync.
+    - A change of the watched state made in Kodi counts when it is still there after 10 seconds, so refreshing an item in Kodi, which resets it, no longer marks it as unwatched on the tracker.
+    - A change of the watched state is kept and sent later if Kodi or the tracker can't be reached.
+    - Fixed marking a whole season or show as watched or unwatched not changing the Kodi library.
+    - Fixed requests to Kodi failing now and then while it reports changes, mostly during an update of its library.
+    - Fixed shows refreshed in Kodi missing in Elementum's library until its next full update.
     - Fixed shows staying without episodes in Elementum's library after an update of the Kodi library.
     - Fixed a movie removed from the library not being restored when Kodi has it again.
     - Fixed search results sometimes getting the content of another .torrent file.
