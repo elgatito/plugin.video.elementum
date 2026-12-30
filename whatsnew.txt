@@ -27,6 +27,13 @@
     - Fixed messages asking to authorize a tracker again (Trakt, Simkl, MDBList, Scrob) that is linked, but not the one chosen in the settings.
     - Elementum writes its own log file, elementum.log, also when it runs without Kodi: in the "elementum_logs" folder of Kodi's temporary folder, or in "logs" next to its settings without Kodi. The folder can be changed in the Advanced category. A new file starts at 10 MB, and the last two are kept.
     - Uploading a log: choose Elementum's own log or Kodi's, in the add-on settings, the Web UI and the TV app. Long logs are cut to their end instead of failing, API keys, tokens and passwords are hidden, and a failed upload shows a message.
+    - Moving finished downloads: files are moved as soon as they are downloaded, and the torrent stays in Elementum and keeps seeding from the new folder. Before, it was moved only after seeding and removed. Only playing or reading the torrent's files holds up the move.
+    - A moved torrent leaves the list when a seeding limit is reached. Its files in the folder for finished downloads are never deleted together with the torrent.
+    - Moving finished downloads no longer overwrites a file with the same name, deletes files of another torrent, or leaves half a file when copying to another disk fails.
+    - Seeking to a part of a video that is not downloaded yet takes about half the time, unless the memory storage is used.
+    - Fixed files that were not selected being downloaded in torrents with more than 500 files.
+    - Fixed videos unpacked from RAR archives not being playable.
+    - Fixed a torrent added again right after its removal being removed too, and a crash during playback.
     - Fixed shows staying without episodes in Elementum's library after an update of the Kodi library.
     - Fixed a movie removed from the library not being restored when Kodi has it again.
     - Fixed search results sometimes getting the content of another .torrent file.

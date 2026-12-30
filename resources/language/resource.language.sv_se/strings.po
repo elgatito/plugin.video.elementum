@@ -798,8 +798,8 @@ msgid "Move finished downloads to separate folders"
 msgstr "Flytta slutförda hämtningar till separata mappar"
 
 msgctxt "#30302"
-msgid "Files will only be moved after seeding is finished (see[CR]- BitTorrent settings), and will wait if currently playing"
-msgstr "Filer flyttas bara efter att delningen är klar (se[CR]- BitTorrent-inställningar) och väntar om de spelas för närvarande"
+msgid "Finished files are moved right away and seeding continues[CR]from the new folder. Waits while the files are being played"
+msgstr "Färdiga filer flyttas direkt och delningen fortsätter[CR]från den nya mappen. Väntar medan filerna spelas"
 
 msgctxt "#30303"
 msgid "RAR archive detected. Download will need to be completed before playback can start and will require around twice the amount of space, continue?"

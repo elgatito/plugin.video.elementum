@@ -794,7 +794,7 @@ msgid "Move finished downloads to separate folders"
 msgstr ""
 
 msgctxt "#30302"
-msgid "Files will only be moved after seeding is finished (see[CR]- BitTorrent settings), and will wait if currently playing"
+msgid "Finished files are moved right away and seeding continues[CR]from the new folder. Waits while the files are being played"
 msgstr ""
 
 msgctxt "#30303"

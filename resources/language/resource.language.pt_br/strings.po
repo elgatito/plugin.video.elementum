@@ -794,8 +794,8 @@ msgid "Move finished downloads to separate folders"
 msgstr "Mover arquivos baixados para uma nova pasta"
 
 msgctxt "#30302"
-msgid "Files will only be moved after seeding is finished (see[CR]- BitTorrent settings), and will wait if currently playing"
-msgstr "Arquivos serão movidos quando a reprodução e tempo de semear terminarem"
+msgid "Finished files are moved right away and seeding continues[CR]from the new folder. Waits while the files are being played"
+msgstr "Os arquivos concluídos são movidos imediatamente e continuam a ser[CR]semeados da nova pasta. Aguarda enquanto os arquivos são reproduzidos"
 
 msgctxt "#30303"
 msgid "RAR archive detected. Download will need to be completed before playback can start and will require around twice the amount of space, continue?"

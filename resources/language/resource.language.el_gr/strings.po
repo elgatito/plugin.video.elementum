@@ -797,8 +797,8 @@ msgid "Move finished downloads to separate folders"
 msgstr "Μετακίνηση των ολοκληρωμένων λήψεων σε ξεχωριστό φάκελο"
 
 msgctxt "#30302"
-msgid "Files will only be moved after seeding is finished (see[CR]- BitTorrent settings), and will wait if currently playing"
-msgstr "Τα αρχεια θα μετακινηθούν οταν τελειωσει η αποστολή (δείτε[CR]- Ρυθμίσεις bittorrent), και περιμένετε αν τώρα γίνεται αναπαραγωγή"
+msgid "Finished files are moved right away and seeding continues[CR]from the new folder. Waits while the files are being played"
+msgstr "Τα ολοκληρωμένα αρχεία μετακινούνται αμέσως και το seeding συνεχίζεται[CR]από τον νέο φάκελο. Περιμένει όσο γίνεται αναπαραγωγή των αρχείων"
 
 msgctxt "#30303"
 msgid "RAR archive detected. Download will need to be completed before playback can start and will require around twice the amount of space, continue?"

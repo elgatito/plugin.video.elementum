@@ -795,8 +795,8 @@ msgid "Move finished downloads to separate folders"
 msgstr "Voltooide downloads naar aparte mappen verplaatsen"
 
 msgctxt "#30302"
-msgid "Files will only be moved after seeding is finished (see[CR]- BitTorrent settings), and will wait if currently playing"
-msgstr "Bestanden worden pas verplaatst nadat het seeden is voltooid (zie[CR]- BitTorrent-instellingen), en wachten als er wordt afgespeeld"
+msgid "Finished files are moved right away and seeding continues[CR]from the new folder. Waits while the files are being played"
+msgstr "Voltooide bestanden worden direct verplaatst en het seeden gaat door[CR]vanuit de nieuwe map. Wacht zolang de bestanden worden afgespeeld"
 
 msgctxt "#30303"
 msgid "RAR archive detected. Download will need to be completed before playback can start and will require around twice the amount of space, continue?"

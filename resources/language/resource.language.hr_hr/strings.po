@@ -812,8 +812,8 @@ msgid "Move finished downloads to separate folders"
 msgstr "Premjesti završena preuzimanja u zasebne mape"
 
 msgctxt "#30302"
-msgid "Files will only be moved after seeding is finished (see[CR]- BitTorrent settings), and will wait if currently playing"
-msgstr "Datoteke će biti samo premještene nakon što dijeljenje završi (pogledajte[CR]- BitTorrent postavke), i čekajte da se nastavi trenutna repodukcija"
+msgid "Finished files are moved right away and seeding continues[CR]from the new folder. Waits while the files are being played"
+msgstr "Dovršene datoteke premještaju se odmah, a dijeljenje se nastavlja[CR]iz nove mape. Čeka dok se datoteke reproduciraju"
 
 msgctxt "#30303"
 msgid "RAR archive detected. Download will need to be completed before playback can start and will require around twice the amount of space, continue?"

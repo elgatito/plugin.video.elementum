@@ -796,8 +796,8 @@ msgid "Move finished downloads to separate folders"
 msgstr "Mozgassa át a kész letöltéseket elkülönített mappákba"
 
 msgctxt "#30302"
-msgid "Files will only be moved after seeding is finished (see[CR]- BitTorrent settings), and will wait if currently playing"
-msgstr "A fájlok csak a seed befejezése után kerülnek mozgatásra (lássa a[CR]- BitTorrent beállításokat), és vár abban az esetben, ha éppen aktív a lejátszás"
+msgid "Finished files are moved right away and seeding continues[CR]from the new folder. Waits while the files are being played"
+msgstr "A kész fájlok azonnal áthelyezésre kerülnek, és a seed az új[CR]mappából folytatódik. Vár, amíg a fájlok lejátszása tart"
 
 msgctxt "#30303"
 msgid "RAR archive detected. Download will need to be completed before playback can start and will require around twice the amount of space, continue?"
