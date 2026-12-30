@@ -10,10 +10,18 @@
     - Pages of the add-on open faster in Kodi.
     - Lists of movies and shows you opened before show up at once, also when their saved copy has expired: it is refreshed in the background, so you see the changes the next time you open the list.
     - Web UI and the TV app: the watchlists and "Next up" on the home page load faster. The first time after this update "Next up" can take longer.
+    - Lists saved from TMDB are used again after a restart of Elementum, instead of mostly being requested anew.
+    - Lists no longer wait while the library is being refreshed, and refreshing a big library is faster.
     - Fixed the Trakt movie watchlist, collection and lists staying empty for a while after a failed request to Trakt.
     - Fixed marking a special (season 0) as watched or unwatched on Trakt, which did it for the whole show.
     - Fixed Trakt calendars: movies in random order and sometimes missing, "hide watched" hiding what was not watched, and "mark as watched" marking another episode.
     - Fixed changes to a Trakt list not showing for days in its shows after opening its movies, and the other way round.
+    - Fixed watched marks and list changes getting lost, and lists turning up empty for a while, after Trakt or TMDB answered that there were too many requests.
+    - Fixed shows staying without episodes in Elementum's library after an update of the Kodi library.
+    - Fixed a movie removed from the library not being restored when Kodi has it again.
+    - Fixed search results sometimes getting the content of another .torrent file.
+    - Fixed the setting "Cache downloaded torrent files after search" doing nothing.
+    - Fixed crashes on malformed torrents and magnets and when reading saved lists, and memory that was not freed after playback.
 
 [B][COLOR red]0.1.124[/COLOR][/B] - 2026-12-29
     - Fixed buffering staying at 98-99% for up to a minute while many seeds are connected, mostly for the next episode of a season pack with memory storage. (Thanks to @KieranDevvs)
