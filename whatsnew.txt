@@ -25,6 +25,8 @@
     - Fixed requests to Kodi failing now and then while it reports changes, mostly during an update of its library.
     - Fixed shows refreshed in Kodi missing in Elementum's library until its next full update.
     - Fixed messages asking to authorize a tracker again (Trakt, Simkl, MDBList, Scrob) that is linked, but not the one chosen in the settings.
+    - Elementum writes its own log file, elementum.log, also when it runs without Kodi: in the "elementum_logs" folder of Kodi's temporary folder, or in "logs" next to its settings without Kodi. The folder can be changed in the Advanced category. A new file starts at 10 MB, and the last two are kept.
+    - Uploading a log: choose Elementum's own log or Kodi's, in the add-on settings, the Web UI and the TV app. Long logs are cut to their end instead of failing, API keys, tokens and passwords are hidden, and a failed upload shows a message.
     - Fixed shows staying without episodes in Elementum's library after an update of the Kodi library.
     - Fixed a movie removed from the library not being restored when Kodi has it again.
     - Fixed search results sometimes getting the content of another .torrent file.
