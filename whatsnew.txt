@@ -73,6 +73,13 @@
     - What is saved of movies, shows and seasons takes less than half of the space and is read faster, which helps most on devices with a microSD card. It is requested anew once after this update.
     - Fixed lists pinned to the menu disappearing, and play links in Jellyfin that could stop working after a restart. Clearing the cache keeps them too.
     - Fixed new searches missing in the search history once it was full.
+    - Playback takes less work in Kodi, and Elementum keeps following it while the add-on is being updated or restarted.
+    - Changing the volume, moving through windows and scanning music in Kodi no longer send requests to Elementum.
+    - Starting Elementum with a big library, updating it and adding shows with many episodes write a lot less to the disk and are faster.
+    - Changing a movie in Kodi makes Elementum read only that movie, not all of them.
+    - Library files (.strm and .nfo) left empty by a power cut are written again.
+    - Fixed Elementum not noticing new items in the Kodi library when a scan ended during a playback, with "Enable synchronization while playback" turned off.
+    - Fixed movies and shows that can't be added to the library after the Kodi library was emptied, until a restart.
     - Fixed a crash on an incomplete Antizapret list.
     - Fixed search results sometimes getting the content of another .torrent file.
     - Fixed the setting "Cache downloaded torrent files after search" doing nothing.

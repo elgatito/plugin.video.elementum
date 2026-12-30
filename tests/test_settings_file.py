@@ -116,7 +116,7 @@ class T(unittest.TestCase):
             stubs[n] = types.ModuleType(n)
         store = {}
         stubs["xbmc"].Monitor = type("Monitor", (), {"__init__": lambda self: None})
-        stubs["six"].ensure_str = stubs["six"].ensure_binary = str
+        stubs["six"].ensure_str, stubs["six"].ensure_binary = bytes.decode, str.encode
         opener = mock.Mock()
         stubs["six.moves"].urllib_request = mock.Mock(build_opener=lambda: opener)
         a = stubs["elementum.addon"]
@@ -150,6 +150,12 @@ class T(unittest.TestCase):
             m.onSettingsChanged()
             m.onSettingsChanged()
             self.assertEqual(writes, [1])
+
+            sent = []
+            mon.call_elementum = lambda url, timeout=None: sent.append(url)
+            for sender, method in (("xbmc", "Player.OnPlay"), ("xbmc", "AudioLibrary.OnUpdate"), ("xbmc", "VideoLibrary.OnUpdate"), ("plugin.video.other", "Other.x"), ("xbmc", "Application.OnVolumeChanged"), ("xbmc", "System.OnQuit"), ("plugin.video.elementum", "Other.elementum_restart")):
+                m.onNotification(sender, method, "{}")
+            self.assertEqual([u.split("method=")[1].split("&")[0] if "method=" in u else u for u in sent], ["Player.OnPlay", "VideoLibrary.OnUpdate", "System.OnQuit", "h/restart"])
 
     def test_buffer_size(self):
         p = os.path.join(self.d, "as.xml")
