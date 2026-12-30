@@ -52,6 +52,16 @@
     - Fixed broken characters in long names of torrents, mostly not in English, in the download progress.
     - Fixed shows staying without episodes in Elementum's library after an update of the Kodi library.
     - Fixed a movie removed from the library not being restored when Kodi has it again.
+    - Fixed a torrent found on several sites being listed several times instead of once with all its sites, mostly with The Pirate Bay.
+    - Fixed a torrent found on two private trackers using the address and key of the other one.
+    - Fixed searching for a wrong episode with both the built-in search and provider add-ons, in seasons that don't start with episode 1.
+    - Fixed web seeds and some tracker addresses getting lost, and equal search results coming in another order each time.
+    - A search no longer waits for a provider add-on that can't be started.
+    - Lists open faster while other data is being saved, and starting a video no longer rebuilds the whole torrent history.
+    - Searching subtitles is faster when there are many, and for local videos it finds those made for exactly that file.
+    - Fixed error pages being saved as subtitles.
+    - Fixed the database staying closed until a restart when compacting it failed, and a failed backup replacing the last good one.
+    - Fixed a crash on an incomplete Antizapret list.
     - Fixed search results sometimes getting the content of another .torrent file.
     - Fixed the setting "Cache downloaded torrent files after search" doing nothing.
     - Fixed requests waiting forever for a server that does not answer.
