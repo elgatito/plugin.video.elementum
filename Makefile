@@ -85,15 +85,13 @@ zipfiles: addon.xml
 
 upload:
 	echo "Uploading zip files"
-	$(eval EXISTS := $(shell github-release info --user $(GIT_USER) --repo $(GIT_REPOSITORY) --tag v$(VERSION) 1>&2 2>/dev/null; echo $$?))
-ifneq ($(EXISTS),1)
+	github-release info --user $(GIT_USER) --repo $(GIT_REPOSITORY) --tag v$(VERSION) >/dev/null 2>&1 || \
 	github-release release \
 		--user $(GIT_USER) \
 		--repo $(GIT_REPOSITORY) \
 		--tag v$(VERSION) \
 		--name "$(VERSION)" \
 		--description "$(VERSION)"
-endif
 
 	sleep 5
 	for arch in $(ARCHS); do \
@@ -103,7 +101,7 @@ endif
 			--replace \
 			--tag v$(VERSION) \
 			--file $(NAME)-$(VERSION).$$arch.zip \
-			--name $(NAME)-$(VERSION).$$arch.zip; \
+			--name $(NAME)-$(VERSION).$$arch.zip || exit 1; \
 	done
 
 	github-release upload \
