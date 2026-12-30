@@ -24,6 +24,7 @@
     - Fixed marking a whole season or show as watched or unwatched not changing the Kodi library.
     - Fixed requests to Kodi failing now and then while it reports changes, mostly during an update of its library.
     - Fixed shows refreshed in Kodi missing in Elementum's library until its next full update.
+    - Fixed messages asking to authorize a tracker again (Trakt, Simkl, MDBList, Scrob) that is linked, but not the one chosen in the settings.
     - Fixed shows staying without episodes in Elementum's library after an update of the Kodi library.
     - Fixed a movie removed from the library not being restored when Kodi has it again.
     - Fixed search results sometimes getting the content of another .torrent file.
