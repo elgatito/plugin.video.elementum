@@ -11,6 +11,7 @@
     - Lists of movies and shows you opened before show up at once, also when their saved copy has expired: it is refreshed in the background, so you see the changes the next time you open the list.
     - Lists of movies, shows, seasons and episodes you open for the first time load faster, most of all with images from fanart.tv or when episodes have no description in your language.
     - The next page of a list of movies or shows is loaded in the background once the current page is shown, so it usually opens at once. The loading stops as soon as you open something else.
+    - Fixed searching movies and shows by title: the last results could not be opened with more than 20 results per page, and with fewer the pages were still 20 long and an empty one could follow.
     - Fixed posters, logos and other images in a wrong language: an image from fanart.tv in the second language no longer replaces one in your language, and your region counts too, for example Brazil or Portugal, Mexico or Spain.
     - Fixed seasons showing the poster of the show or of another season when images from fanart.tv are used.
     - Kodi gets the 10 best images of each kind to choose from instead of all of them, which makes lists a lot smaller.
