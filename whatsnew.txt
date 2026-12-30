@@ -33,6 +33,8 @@
     - A change of the watched state made in Kodi counts when it is still there after 10 seconds, so refreshing an item in Kodi, which resets it, no longer marks it as unwatched on the tracker.
     - A change of the watched state is kept and sent later if Kodi or the tracker can't be reached.
     - If Kodi loses most of its watched states at once, Elementum restores them instead of removing them from the tracker.
+    - Fixed new movies and shows of a watchlist, collection or list never getting into the library if the list, TMDB or the library folder was not available during a sync.
+    - "Remove from Elementum library, when item is deleted from Kodi library" now works for shows too, not only for movies.
     - Fixed marking a whole season or show as watched or unwatched not changing the Kodi library.
     - Fixed requests to Kodi failing now and then while it reports changes, mostly during an update of its library.
     - Fixed shows refreshed in Kodi missing in Elementum's library until its next full update.
