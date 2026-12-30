@@ -1,54 +1,35 @@
-<!--- 
-      DEVELOPMENT OF plugin.video.elementum is stopped! 
-      YOU WILL NOT GET SUPPORT or HELP!
-      
-      Feel free to fork the project!
+<!--
+Title: say what happens, like "Next episode does not start after a season pack", not "Doesn't work".
+
+Before you report:
+- Update to the latest version and search the existing issues, closed ones too.
+- A torrent site (provider) finds nothing or does not log in? Report it in
+  https://github.com/elgatito/script.elementum.burst/issues instead.
+- Other projects (TV app, Docker, LT2http...): https://elementum.surge.sh/help/report-issue/
+
+Asking for a feature? Delete everything below and describe what you want to do and why.
+
+Issues and uploaded logs are public: never post logins, passkeys or cookies.
 -->
 
-<!--- ISSUES ABOUT PROVIDERS DO NOT BELONG HERE -->
-<!--- If you open an issue about providers, it will get closed,
-      its title and content will get removed, and your GitHub
-      account will be blocked from this repository.
-      Proceed to the next steps if you understand this warning. -->
+**What happens, and what should happen instead**
 
-<!--- Describe the issue briefly and as best as you can in the Title above -->
-<!--- Issue titles like "Last version crashes", "0.9.x crashing",
-      or "Nothing works after update" are the worst. Put some effort
-      in describing your issue properly, and we'll put some effort
-      in fixing it as soon as possible -->
-<!--- Bug reports without logs will likely be dismissed and closed -->
 
-## Expected Behavior
-<!--- If you're describing a bug, tell us what should happen -->
-<!--- If you're suggesting a change/improvement, tell us how it should work -->
-
-## Current Behavior
-<!--- If describing a bug, tell us what happens instead of the expected behavior -->
-<!--- If suggesting a change/improvement, explain the difference from current behavior -->
-
-## Possible Solution
-<!--- Not obligatory, but suggest a fix/reason for the bug, -->
-<!--- or ideas how to implement the addition or change -->
-
-## Steps to Reproduce (for bugs)
-<!--- Provide a link to a live example, or an unambiguous set of steps to -->
-<!--- reproduce this bug. Include code to reproduce, if relevant -->
+**Steps to repeat it**
 1.
 2.
-3.
-4.
 
-## Context
-<!--- How has this issue affected you? What are you trying to accomplish? -->
-<!--- Providing context helps us come up with a solution that is most useful in the real world -->
+**When it happened** (the time, to find it in the log)
 
-## Your Environment
-<!--- Include as many relevant details about the environment you experienced the bug in -->
-* Version used:
-<!--- Which version of Elementum are you using? -->
-* Environment name and version:
-<!--- Which Kodi version (16 [Jarvis] or 17 [Krypton]) and OS, eg. SPMC, OSMC, OpenELEC, LibreELEC, etc. -->
-* Operating System and version:
-<!--- eg. Android 4/5/6, Windows 7/8/10, macOS 10.11, Ubuntu 16.10, etc. -->
-* Link to Kodi debug log:
-<!--- See http://elementum.surge.sh/contribute/log/ -->
+
+**Versions**
+- Elementum:
+- Kodi (or "without Kodi"):
+- Device and system (e.g. NVIDIA Shield, Android 11):
+- How Elementum runs (Kodi add-on, server, Docker):
+- TV app and TV model, if you use it:
+- Last version that worked, if you know it:
+
+**Log** (link or attached file)
+<!-- Reports without a log usually can't be solved. Turn on debug logging, repeat the problem,
+then upload the log: https://elementum.surge.sh/help/log/ -->
