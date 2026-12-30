@@ -93,10 +93,20 @@
     - Fixed the setting "Cache downloaded torrent files after search" doing nothing.
     - Fixed requests waiting forever for a server that does not answer.
     - Elementum checks the certificates of the services it uses, like Trakt, Simkl, MDBList, TMDB, OpenSubtitles and GitHub, so nobody on the way can read your logins or change the answers. It also works on old devices and with a wrong date after the start. Your own Scrob server needs a valid certificate too if you use it with https and a host name.
+    - If you protect Elementum with a login and password: Kodi's debug log no longer has the password, and the pages for developers (/debug/pprof and others), one of which showed it, need the login too. If you have uploaded such a log, change the password.
     - Internal DNS: a blocked address of a site no longer holds up the connection, the next one is tried after 0.3 seconds. Fixed the list of OpenNIC servers and IPv6 addresses never being used.
     - Kodi's check for updates in Elementum's repository is faster, and an add-on that can't be read for a moment no longer disappears from it. Fixed its missing images and changelogs.
     - Fixed Elementum not stopping while a video or another long request was open.
     - Fixed crashes on malformed torrents and magnets, on empty entries in Trakt lists, when reading saved lists and when episodes are removed in Kodi, and memory that was not freed after playback.
+    - Fixed a torrent missing after a restart when a power cut had left its .torrent file empty. The settings of the built-in search and the list of IPTV playlists are saved more safely too.
+    - Fixed the temporary folder being emptied with each change of the settings, which broke search results that were still open. In a folder you have chosen yourself Elementum only deletes its own files.
+    - Fixed about half of the searches by text not remembering the torrent you chose.
+    - Fixed the login, password or cookies of a site in the settings of the built-in search being erased when the keyboard was cancelled.
+    - Fixed the free space including what Linux keeps for the system, so a download could start that did not fit.
+    - Fixed choosing a network interface sometimes saving another one.
+    - Live TV: lists of channels open faster and need much less memory with big playlists, and big playlists are read faster.
+    - The library for Jellyfin is updated with less reading from the disk: only new and changed files are read.
+    - Kodi shows an error of Elementum at once, instead of repeating the request three times first.
     - Fixed the 32-bit version of Elementum being installed on some 64-bit Android boxes, and "linux_armv7_softfp" chosen as the application platform type installing another version.
 
 [B][COLOR red]0.1.124[/COLOR][/B] - 2026-12-29
