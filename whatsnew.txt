@@ -85,6 +85,7 @@
     - A search no longer waits for a provider add-on that can't be started.
     - The built-in search is faster: a site gets all its main queries at once, and of sites with a page for each torrent only the pages of the best results are opened.
     - When the time of a built-in search is up, what the slow sites have found so far is shown too.
+    - Fixed icons of the sites missing in results and settings of the built-in search, when Kodi runs on another device than Elementum.
     - Fixed a crash when searching for a movie or show without IDs of other sites on TMDB.
     - Fixed titles like "Scream", "Camelot" or "Tsunami" making a torrent look like a screener, a cam or a telesync recording.
     - Lists open faster while other data is being saved, and starting a video no longer rebuilds the whole torrent history.
