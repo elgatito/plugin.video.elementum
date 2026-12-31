@@ -85,13 +85,14 @@ zipfiles: addon.xml
 
 upload:
 	echo "Uploading zip files"
+	notes=$$(scripts/release_notes.sh $(VERSION)) || notes="$(VERSION)"; \
 	github-release info --user $(GIT_USER) --repo $(GIT_REPOSITORY) --tag v$(VERSION) >/dev/null 2>&1 || \
 	github-release release \
 		--user $(GIT_USER) \
 		--repo $(GIT_REPOSITORY) \
 		--tag v$(VERSION) \
 		--name "$(VERSION)" \
-		--description "$(VERSION)"
+		--description "$$notes"
 
 	sleep 5
 	for arch in $(ARCHS); do \
