@@ -6,6 +6,10 @@
     - It is driven by community.
     - Source is open, so you can fork everything and contribute back.
 
+[B][COLOR red]0.1.126[/COLOR][/B] - 2026-12-31
+    - Fixed 4K torrents missing in results of Torrentio with the built-in search, for example from Rutracker: all its trackers shared 10 results, now each tracker has its own limit.
+    - Added "Maximum magnets per provider" to "Built-in search settings", 20 by default. Sites that return magnet links directly now show more results, as these need no more requests. "Maximum results per provider" is for torrent files and for sites where the page of each result has to be opened.
+
 [B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-31
     - Pages of the add-on open faster in Kodi.
     - Lists of movies and shows you opened before show up at once, also when their saved copy has expired: it is refreshed in the background, so you see the changes the next time you open the list.
