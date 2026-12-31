@@ -6,7 +6,7 @@
     - It is driven by community.
     - Source is open, so you can fork everything and contribute back.
 
-[B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-29
+[B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-31
     - Pages of the add-on open faster in Kodi.
     - Lists of movies and shows you opened before show up at once, also when their saved copy has expired: it is refreshed in the background, so you see the changes the next time you open the list.
     - Lists of movies, shows, seasons and episodes you open for the first time load faster, most of all with images from fanart.tv or when episodes have no description in your language.
