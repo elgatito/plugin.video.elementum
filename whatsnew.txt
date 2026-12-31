@@ -46,6 +46,7 @@
     - Fixed messages asking to authorize a tracker again (Trakt, Simkl, MDBList, Scrob) that is linked, but not the one chosen in the settings.
     - Elementum writes its own log file, elementum.log, also when it runs without Kodi: in the "elementum_logs" folder of Kodi's temporary folder, or in "logs" next to its settings without Kodi. The folder can be changed in the Advanced category. A new file starts at 10 MB, and the last two are kept. After a crash, its reason is added at the next start.
     - Uploading a log: choose Elementum's own log or Kodi's, in the add-on settings, the Web UI and the TV app. Long logs are cut to their end instead of failing, API keys, tokens and passwords are hidden, and a failed upload shows a message.
+    - Elementum no longer writes your API keys, tokens, passwords, cookies and the usual keys of private trackers to the logs.
     - Moving finished downloads: files are moved as soon as they are downloaded, and the torrent stays in Elementum and keeps seeding from the new folder. Before, it was moved only after seeding and removed. Only playing or reading the torrent's files holds up the move.
     - A moved torrent leaves the list when a seeding limit is reached. Its files in the folder for finished downloads are never deleted together with the torrent.
     - Moving finished downloads no longer overwrites a file with the same name, deletes files of another torrent, or leaves half a file when copying to another disk fails. A copy starts only if there is enough free space.
@@ -57,6 +58,11 @@
     - The memory storage takes memory as the video arrives, not all of it when the playback starts.
     - Playing a magnet with the file storage starts much faster when there are only a few seeders: Elementum dropped them once it knew the files, and connected to them again a minute later.
     - Fixed a magnet sometimes failing with a timeout although its files were already known, mostly on slow devices.
+    - Playback starts sooner, most of all with torrents that have big pieces.
+    - Fixed the next episode of a season pack being downloaded a second time while it plays, with the memory storage.
+    - Fixed the start of the next episode in the same torrent: the previous episode got its position and progress (Thanks to @vasilky3), and the new one could miss its subtitles and its resume point and be removed after 15 minutes.
+    - Fixed seeking on some systems waiting for the beginning of the video each time, and stalls of playback when a video is read at several places at once or a part of it was dropped from the memory storage (Thanks to @vasilky3).
+    - Videos played in the Web UI, the TV app or another app have their next parts downloaded first, as in Kodi.
     - Elementum uses much less of the processor when it has many torrents, and starts faster with them.
     - Fixed files that were not selected being downloaded in torrents with more than 500 files.
     - Fixed videos unpacked from RAR archives not being playable.
