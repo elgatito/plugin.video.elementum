@@ -29,6 +29,7 @@
     - Fixed Trakt calendars: movies in random order and sometimes missing, "hide watched" hiding what was not watched, and "mark as watched" marking another episode.
     - Fixed changes to a Trakt list not showing for days in its shows after opening its movies, and the other way round.
     - Fixed changes to a list not showing for days after a failed request to the tracker, in the other lists of MDBList after one of them was opened, and on the next pages of your own Trakt calendars.
+    - Fixed sorting Trakt lists of movies and shows by date when "Use Trakt information in Trakt lists" is on: they were sorted by title. (Thanks to @andresiko)
     - Fixed "Delete item from start menu" missing for Trakt lists of shows.
     - Fixed a negative number of unwatched episodes in Trakt lists, for watched shows with episodes that are not aired yet.
     - Fixed watched marks and list changes getting lost, and lists turning up empty for a while, after Trakt or TMDB answered that there were too many requests.
