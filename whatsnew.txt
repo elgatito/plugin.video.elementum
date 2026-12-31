@@ -53,6 +53,11 @@
     - If a moved file is not there when Elementum starts, for example because its disk is not connected, the torrent stays paused instead of downloading the file again.
     - Folders for finished downloads that are inside the download folder are no longer listed as leftover files.
     - Seeking to a part of a video that is not downloaded yet takes about half the time, unless the memory storage is used.
+    - Fixed playback with the memory storage stopping for 10 to 20 seconds in the middle of a video or after a seek, and stopping for good shortly before the end when there are only a few seeders.
+    - The memory storage takes memory as the video arrives, not all of it when the playback starts.
+    - Playing a magnet with the file storage starts much faster when there are only a few seeders: Elementum dropped them once it knew the files, and connected to them again a minute later.
+    - Fixed a magnet sometimes failing with a timeout although its files were already known, mostly on slow devices.
+    - Elementum uses much less of the processor when it has many torrents, and starts faster with them.
     - Fixed files that were not selected being downloaded in torrents with more than 500 files.
     - Fixed videos unpacked from RAR archives not being playable.
     - Fixed a torrent added again right after its removal being removed too, and a crash during playback.
