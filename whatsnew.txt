@@ -125,6 +125,7 @@
     - Fixed the custom server for the internal DNS not being used. If one of the DNS servers blocks a site, the answer of another one is used.
     - Fixed requests going around your proxy when its login or password has characters like # or /. Enter them as they are.
     - The internal proxy only accepts requests from your local network, VPN and Kodi. It has no password, so before anyone could use it on a device that can be reached from the internet.
+    - Elementum is built with Go 1.27.5, which fixes six security problems in its network code. Most of them allowed a server or another device to make Elementum use a lot of the processor or memory.
     - Pages and searches load faster with Antizapret: a site is looked up once in 10 minutes, not for each request. The last list of blocked sites is used if there is no connection to its server.
     - Fixed Elementum answering with errors when only a password is set for it, without a login.
 
