@@ -13,6 +13,7 @@
     - The next page of a list of movies or shows is loaded in the background once the current page is shown, so it usually opens at once. The loading stops as soon as you open something else.
     - Fixed lists opening in different views: the default view is now used in every list, also when you go back. Without a default view, the view you chose last stays for all lists of the same type.
     - Fixed "Default view" in Trakt calendars, which changed the view of show lists, and in the menus of languages and countries, which did not save it.
+    - Choosing "Default" as the sorting of a list brings back its original order at once, before you had to open the list again. (Thanks to @andresiko)
     - Fixed searching movies and shows by title: the last results could not be opened with more than 20 results per page, and with fewer the pages were still 20 long and an empty one could follow.
     - Fixed posters, logos and other images in a wrong language: an image from fanart.tv in the second language no longer replaces one in your language, and your region counts too, for example Brazil or Portugal, Mexico or Spain.
     - Fixed seasons showing the poster of the show or of another season when images from fanart.tv are used.
@@ -30,7 +31,7 @@
     - Fixed changes to a Trakt list not showing for days in its shows after opening its movies, and the other way round.
     - Fixed changes to a list not showing for days after a failed request to the tracker, in the other lists of MDBList after one of them was opened, and on the next pages of your own Trakt calendars.
     - Fixed sorting Trakt lists of movies and shows by date when "Use Trakt information in Trakt lists" is on: they were sorted by title. (Thanks to @andresiko)
-    - Seasons and episodes can be sorted by date in Kodi.
+    - Seasons and episodes can be sorted by date in Kodi. The Trakt calendars "My Releases" and "All Releases" are sorted by the day of the release on DVD, not in cinemas.
     - Fixed "My progress" ignoring the sorting by air date when "Use Trakt information in Trakt lists" is on, and air dates of shows and episodes there being a day late for many shows, or 0001-01-01 when there is none yet.
     - Fixed "Delete item from start menu" missing for Trakt lists of shows.
     - Fixed a negative number of unwatched episodes in Trakt lists, for watched shows with episodes that are not aired yet.
@@ -69,6 +70,7 @@
     - Elementum uses much less of the processor when it has many torrents, and starts faster with them.
     - Fixed files that were not selected being downloaded in torrents with more than 500 files.
     - Fixed videos unpacked from RAR archives not being playable.
+    - Fixed a RAR archive not being unpacked again after the first try failed, for example because unrar was missing.
     - Fixed a torrent added again right after its removal being removed too, and a crash during playback.
     - Fixed endless reading of a video after its torrent was removed, which kept the processor busy.
     - Fixed torrents being checked anew after a crash of Elementum while it was saving their state.
@@ -119,6 +121,8 @@
     - Fixed the free space including what Linux keeps for the system, so a download could start that did not fit.
     - Fixed choosing a network interface sometimes saving another one.
     - Live TV: lists of channels open faster and need much less memory with big playlists, and big playlists are read faster.
+    - Web UI and the TV app: in TV channels the title and the buttons stay on the screen while the list scrolls, long lists stay fast, and Channel up and down (Page Up and Page Down in a browser) turn pages.
+    - Web UI and the TV app: TV channels opens where you left it: the playlist, the group, the sorting and the last channel. While a channel plays, Back closes its information first, and Channel up goes to the previous channel of the list.
     - The library for Jellyfin is updated with less reading from the disk: only new and changed files are read.
     - Kodi shows an error of Elementum at once, instead of repeating the request three times first.
     - Fixed the 32-bit version of Elementum being installed on some 64-bit Android boxes, and "linux_armv7_softfp" chosen as the application platform type installing another version.
@@ -243,6 +247,7 @@
     - Simkl "My Lists" now shows your library by status, like "My Movies" and "My TV Shows" on simkl.com: Watching, Plan to Watch, On Hold, Completed and Dropped, followed by custom lists for PRO and VIP accounts. These lists can also be selected for library sync. (#1198)
     - Simkl now has "My Collection" in Movies and TV Shows: your whole Simkl library in every status together, like Trakt collection. It can be synced into the Kodi library with "Sync items from collections into Kodi library". Adding to collection adds to Plan to Watch, removing from it is done on simkl.com. (#1198)
     - Fixed Elementum not starting on systems with a slow or unresponsive DNS server (e.g. a broken IPv6 DNS from the router): built-in DNS-over-HTTPS providers no longer depend on system DNS to start.
+    - Added Slovenian translation. (Thanks to @CiRiL66)
 
 [B][COLOR red]0.1.117[/COLOR][/B] - 2026-11-02
     - Added "Random" to Movies and TV Shows: a shuffled set of popular TMDB titles, different on every visit, to discover something you have not seen yet. (#802)
@@ -329,6 +334,7 @@
     - Fixed the issue of handling episodes with empty AirDate. (Thanks to @antonsoroko)
     - Multiple changes for customizing file selection from external addons. (Thanks to @sk8ordi3)
     - Fixed context actions for Elementum that runs with authentication. (Thanks to @antonsoroko)
+    - Updated Ukrainian translation. (Thanks to @stas-demydiuk)
     - Changed selection of listen interface and handling of changed ports.
 
 [B][COLOR red]0.1.112[/COLOR][/B] - 2025-09-14
