@@ -119,6 +119,14 @@
     - The library for Jellyfin is updated with less reading from the disk: only new and changed files are read.
     - Kodi shows an error of Elementum at once, instead of repeating the request three times first.
     - Fixed the 32-bit version of Elementum being installed on some 64-bit Android boxes, and "linux_armv7_softfp" chosen as the application platform type installing another version.
+    - Choosing the network interface of a VPN for torrents: torrents now also work when the VPN connects after Elementum was started, before they needed a restart of Elementum. As long as the VPN is not there, torrents have no connection at all.
+    - Fixed connections of torrents going around the VPN on Linux when its interface is chosen as the outgoing interface. Choose it as the listening interface too, so that everything goes through the VPN.
+    - Fixed half of the connections of torrents failing when the chosen outgoing interface also has an IPv6 address.
+    - Fixed the custom server for the internal DNS not being used. If one of the DNS servers blocks a site, the answer of another one is used.
+    - Fixed requests going around your proxy when its login or password has characters like # or /. Enter them as they are.
+    - The internal proxy only accepts requests from your local network, VPN and Kodi. It has no password, so before anyone could use it on a device that can be reached from the internet.
+    - Pages and searches load faster with Antizapret: a site is looked up once in 10 minutes, not for each request. The last list of blocked sites is used if there is no connection to its server.
+    - Fixed Elementum answering with errors when only a password is set for it, without a login.
 
 [B][COLOR red]0.1.124[/COLOR][/B] - 2026-12-29
     - Fixed buffering staying at 98-99% for up to a minute while many seeds are connected, mostly for the next episode of a season pack with memory storage. (Thanks to @KieranDevvs)
