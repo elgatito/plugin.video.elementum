@@ -3131,3 +3131,7 @@ msgstr "Naplófájlok útvonala"
 msgctxt "#30927"
 msgid "Upload /debug/elementum (with elementum.log) to pastebin"
 msgstr "A /debug/elementum feltöltése (elementum.log fájllal) a pastebinre"
+
+msgctxt "#30928"
+msgid "Maximum magnets per provider"
+msgstr "Maximum magnet hivatkozások kiszolgálónként"

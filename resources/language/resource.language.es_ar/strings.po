@@ -3130,3 +3130,7 @@ msgstr "Ruta archivos de registro"
 msgctxt "#30927"
 msgid "Upload /debug/elementum (with elementum.log) to pastebin"
 msgstr "Subir /debug/elementum (con elementum.log) a pastebin"
+
+msgctxt "#30928"
+msgid "Maximum magnets per provider"
+msgstr "Cantidad máxima de magnets por proveedor"

@@ -3130,3 +3130,7 @@ msgstr "Pad voor logbestanden"
 msgctxt "#30927"
 msgid "Upload /debug/elementum (with elementum.log) to pastebin"
 msgstr "/debug/elementum (met elementum.log) uploaden naar pastebin"
+
+msgctxt "#30928"
+msgid "Maximum magnets per provider"
+msgstr "Maximumaantal magnetlinks per provider"

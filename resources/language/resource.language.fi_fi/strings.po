@@ -3129,3 +3129,7 @@ msgstr "Lokitiedostojen polku"
 msgctxt "#30927"
 msgid "Upload /debug/elementum (with elementum.log) to pastebin"
 msgstr "Lähetä /debug/elementum (elementum.log mukana) pastebiniin"
+
+msgctxt "#30928"
+msgid "Maximum magnets per provider"
+msgstr "Magnet-linkkejä enintään tarjoajaa kohden"

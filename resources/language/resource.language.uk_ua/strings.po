@@ -3130,3 +3130,7 @@ msgstr "Тека розташування файлів журналу"
 msgctxt "#30927"
 msgid "Upload /debug/elementum (with elementum.log) to pastebin"
 msgstr "Завантажити /debug/elementum (включно з elementum.log) на pastebin"
+
+msgctxt "#30928"
+msgid "Maximum magnets per provider"
+msgstr "Максимальна кіл-ть magnet-посилань для провайдера"

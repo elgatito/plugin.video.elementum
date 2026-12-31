@@ -3130,3 +3130,7 @@ msgstr "Cesta k súborom denníka"
 msgctxt "#30927"
 msgid "Upload /debug/elementum (with elementum.log) to pastebin"
 msgstr "Nahrať /debug/elementum (s elementum.log) na pastebin"
+
+msgctxt "#30928"
+msgid "Maximum magnets per provider"
+msgstr "Maximum odkazov magnet na poskytovateľa"

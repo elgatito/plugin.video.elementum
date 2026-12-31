@@ -3147,3 +3147,7 @@ msgstr "Pot do dnevniških datotek"
 msgctxt "#30927"
 msgid "Upload /debug/elementum (with elementum.log) to pastebin"
 msgstr "Pošlji /debug/elementum (s elementum.log zapisom) na pastebin"
+
+msgctxt "#30928"
+msgid "Maximum magnets per provider"
+msgstr "Največ magnetnih povezav na ponudnika"

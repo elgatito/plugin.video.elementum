@@ -3139,3 +3139,7 @@ msgstr "Chemin des fichiers journaux"
 msgctxt "#30927"
 msgid "Upload /debug/elementum (with elementum.log) to pastebin"
 msgstr "Uploader /debug/elementum (avec elementum.log) vers le presse-papier"
+
+msgctxt "#30928"
+msgid "Maximum magnets per provider"
+msgstr "Maximum de liens magnet par provider"

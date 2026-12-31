@@ -3134,3 +3134,7 @@ msgstr "נתיב קובצי היומן"
 msgctxt "#30927"
 msgid "Upload /debug/elementum (with elementum.log) to pastebin"
 msgstr "העלה את /debug/elementum (עם elementum.log) ל-pastebin"
+
+msgctxt "#30928"
+msgid "Maximum magnets per provider"
+msgstr "מקסימום קישורי magnet לספק"
