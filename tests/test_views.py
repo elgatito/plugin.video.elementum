@@ -17,7 +17,7 @@ class Kodi(object):
 
     def __init__(self):
         self.path, self.type, self.view, self.saved, self.commands, self.spinner = "", "", "", {}, [], False
-        self.props = {}
+        self.props, self.sort, self.refreshed = {}, "Default", 0
 
     def open(self, path, content_type="movies"):
         self.path, self.type, self.view = path, content_type, self.saved.get(path, "50")
@@ -27,14 +27,21 @@ class Kodi(object):
 
     def frame(self):
         for command in self.commands:
+            if command == "Container.Refresh":
+                self.refreshed += 1
+                continue
             self.choose(command[len("Container.SetViewMode("):-1])
         self.commands = []
 
     def getInfoLabel(self, name):
-        return {"Container.FolderPath": self.path, "Container.Property(elementum.view)": self.type, "Container.Viewmode": "View " + self.view}[name]
+        return {"Container.FolderPath": self.path, "Container.Property(elementum.view)": self.type, "Container.Viewmode": "View " + self.view,
+                "Container.SortMethod": self.sort}[name]
 
     def getCondVisibility(self, condition):
         return not self.spinner and condition == "Control.IsVisible(%s)" % self.view
+
+    def getLocalizedString(self, number):
+        return {571: "Default"}[number]
 
     def executebuiltin(self, command):
         self.commands.append(command)
@@ -63,7 +70,7 @@ def current_view():
 kodi = None
 database = ""
 logged = []
-stub("kodi_six", xbmc=types.SimpleNamespace(**dict((n, lambda *a, n=n: getattr(kodi, n)(*a)) for n in ("getInfoLabel", "getCondVisibility", "executebuiltin", "getSkinDir"))),
+stub("kodi_six", xbmc=types.SimpleNamespace(**dict((n, lambda *a, n=n: getattr(kodi, n)(*a)) for n in ("getInfoLabel", "getCondVisibility", "executebuiltin", "getSkinDir", "getLocalizedString"))),
      xbmcgui=types.SimpleNamespace(Window=lambda _id: kodi, getCurrentWindowId=lambda: kodi.window))
 stub("elementum").__path__ = [os.path.join(SITE, "elementum")]
 stub("elementum.addon", ADDON=types.SimpleNamespace(getSetting=lambda k: settings.get(k, "")))
@@ -156,6 +163,27 @@ class Views(unittest.TestCase):
         kodi.open("plugin://plugin.video.other/movies", "")
         self.look()
         self.assertEqual((kodi.view, kodi.props), ("50", {}))
+
+    def sorted_by(self, method):
+        kodi.sort = method
+        self.look()
+        return kodi.refreshed
+
+    def test_default_sorting_reloads_the_list(self):
+        self.opened("/a")
+        self.assertEqual(self.sorted_by("Date"), 0)
+        self.assertEqual(self.sorted_by(""), 0)  # nothing can be told now
+        self.assertEqual(self.sorted_by("Default"), 1)
+        self.assertEqual(self.sorted_by("Default"), 1)  # once is enough
+        self.assertEqual(self.sorted_by("Name"), 1)
+        self.assertEqual(self.sorted_by("Default"), 2)
+
+    def test_opening_a_list_is_no_choice_of_sorting(self):
+        self.opened("/a")
+        self.sorted_by("Date")
+        kodi.sort = "Default"  # as Kodi saved it for the other list
+        self.opened("/b")
+        self.assertEqual(kodi.refreshed, 0)
 
     def test_configured_view(self):
         self.assertEqual(configured_view("movies"), "")
