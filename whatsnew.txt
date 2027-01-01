@@ -12,6 +12,13 @@
     - Web UI: films the device cannot play are converted while they play: DTS sound, 10-bit H.264, HEVC in browsers without it, HDR and Dolby Vision. Separate audio and subtitle files of a torrent can be chosen too. Kodi still gets the file itself.
     - Added "Convert films the Web UI cannot play" to "Playback", on by default. The graphics card helps on Windows and Linux x64, it can be left out.
     - Fixed "Load torrents from torrents folder paused": it had no effect, the torrents were started anyway. It is off by default now, torrents then come back as you left them, running or paused.
+    - Fixed torrents going around your proxy when "Use Antizapret proxy" was left on: your own address was visible to others.
+    - With "Use Proxy for trackers" alone, the addresses of trackers are looked up through the proxy too, if it is a SOCKS5 one.
+    - Fixed "Connections limit": a torrent never used more than 75 connections. Your limits also stay when a "Libtorrent settings profile" is chosen, which replaced them.
+    - Fixed DHT, LSD and UPnP staying off until the next start after libtorrent.config was changed. Negative numbers and comments after a value work in it.
+    - Fixed "Language code for subtitles": subtitles in the language of Kodi were loaded first anyway.
+    - Fixed "Disable background progress dialog on playback": a dialog that was open stayed on the screen during the playback.
+    - Fixed "Log level" for the part of the add-on that runs in Kodi: it always wrote everything.
 
 [B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-31
     - Pages of the add-on open faster in Kodi.
