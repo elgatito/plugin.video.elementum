@@ -33,7 +33,7 @@
         <website>http://elementum.surge.sh/</website>
         <source>https://github.com/elgatito/plugin.video.elementum</source>
         <forum></forum>
-        <license>Non commercial. See https://github.com/elgatito/plugin.video.elementum/blob/master/LICENSE</license>
+        <license>GPL-3.0-only</license>
         <assets>
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
