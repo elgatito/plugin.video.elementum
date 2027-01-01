@@ -3134,3 +3134,19 @@ msgstr "Завантажити /debug/elementum (включно з elementum.log
 msgctxt "#30928"
 msgid "Maximum magnets per provider"
 msgstr "Максимальна кіл-ть magnet-посилань для провайдера"
+
+msgctxt "#30929"
+msgid "Convert films the Web UI cannot play"
+msgstr "Конвертувати фільми, які вебінтерфейс не може відтворити"
+
+msgctxt "#30930"
+msgid "On"
+msgstr "Так"
+
+msgctxt "#30931"
+msgid "On, without the graphics card"
+msgstr "Так, без відеокарти"
+
+msgctxt "#30932"
+msgid "Off"
+msgstr "Ні"

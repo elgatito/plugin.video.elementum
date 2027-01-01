@@ -3135,3 +3135,19 @@ msgstr "A /debug/elementum feltöltése (elementum.log fájllal) a pastebinre"
 msgctxt "#30928"
 msgid "Maximum magnets per provider"
 msgstr "Maximum magnet hivatkozások kiszolgálónként"
+
+msgctxt "#30929"
+msgid "Convert films the Web UI cannot play"
+msgstr "A webes felület által nem lejátszható filmek átalakítása"
+
+msgctxt "#30930"
+msgid "On"
+msgstr "Igen"
+
+msgctxt "#30931"
+msgid "On, without the graphics card"
+msgstr "Igen, a videokártya nélkül"
+
+msgctxt "#30932"
+msgid "Off"
+msgstr "Nem"

@@ -3134,3 +3134,19 @@ msgstr "Subir /debug/elementum (con elementum.log) a pastebin"
 msgctxt "#30928"
 msgid "Maximum magnets per provider"
 msgstr "Cantidad máxima de magnets por proveedor"
+
+msgctxt "#30929"
+msgid "Convert films the Web UI cannot play"
+msgstr "Convertir las películas que la interfaz web no puede reproducir"
+
+msgctxt "#30930"
+msgid "On"
+msgstr "Sí"
+
+msgctxt "#30931"
+msgid "On, without the graphics card"
+msgstr "Sí, sin la placa de video"
+
+msgctxt "#30932"
+msgid "Off"
+msgstr "No"

@@ -3137,3 +3137,19 @@ msgstr "Ανέβασμα του /debug/elementum (μαζί με το elementum.l
 msgctxt "#30928"
 msgid "Maximum magnets per provider"
 msgstr "Μέγιστα magnet ανά πάροχο"
+
+msgctxt "#30929"
+msgid "Convert films the Web UI cannot play"
+msgstr "Μετατροπή ταινιών που δεν μπορεί να αναπαράγει το Web UI"
+
+msgctxt "#30930"
+msgid "On"
+msgstr "Ναι"
+
+msgctxt "#30931"
+msgid "On, without the graphics card"
+msgstr "Ναι, χωρίς την κάρτα γραφικών"
+
+msgctxt "#30932"
+msgid "Off"
+msgstr "Όχι"

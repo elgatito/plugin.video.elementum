@@ -3151,3 +3151,19 @@ msgstr "Pošlji /debug/elementum (s elementum.log zapisom) na pastebin"
 msgctxt "#30928"
 msgid "Maximum magnets per provider"
 msgstr "Največ magnetnih povezav na ponudnika"
+
+msgctxt "#30929"
+msgid "Convert films the Web UI cannot play"
+msgstr "Pretvori filme, ki jih spletni vmesnik ne more predvajati"
+
+msgctxt "#30930"
+msgid "On"
+msgstr "Da"
+
+msgctxt "#30931"
+msgid "On, without the graphics card"
+msgstr "Da, brez grafične kartice"
+
+msgctxt "#30932"
+msgid "Off"
+msgstr "Ne"

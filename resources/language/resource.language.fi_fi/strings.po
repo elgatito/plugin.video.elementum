@@ -3133,3 +3133,19 @@ msgstr "Lähetä /debug/elementum (elementum.log mukana) pastebiniin"
 msgctxt "#30928"
 msgid "Maximum magnets per provider"
 msgstr "Magnet-linkkejä enintään tarjoajaa kohden"
+
+msgctxt "#30929"
+msgid "Convert films the Web UI cannot play"
+msgstr "Muunna elokuvat, joita verkkokäyttöliittymä ei voi toistaa"
+
+msgctxt "#30930"
+msgid "On"
+msgstr "Kyllä"
+
+msgctxt "#30931"
+msgid "On, without the graphics card"
+msgstr "Kyllä, ilman näytönohjainta"
+
+msgctxt "#30932"
+msgid "Off"
+msgstr "Ei"

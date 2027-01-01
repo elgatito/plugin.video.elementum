@@ -3147,3 +3147,19 @@ msgstr ""
 msgctxt "#30928"
 msgid "Maximum magnets per provider"
 msgstr ""
+
+msgctxt "#30929"
+msgid "Convert films the Web UI cannot play"
+msgstr ""
+
+msgctxt "#30930"
+msgid "On"
+msgstr ""
+
+msgctxt "#30931"
+msgid "On, without the graphics card"
+msgstr ""
+
+msgctxt "#30932"
+msgid "Off"
+msgstr ""

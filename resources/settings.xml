@@ -15,6 +15,7 @@
         <setting label="30641" type="lsep" />
         <setting id="play_resume_action" type="enum" label="30642" lvalues="30643|30644|30645" default="1" />
         <setting id="play_resume_back" label="30516" type="slider" option="int" range="0,1,120" default="0" />
+        <setting id="film_conversion" type="enum" label="30929" lvalues="30930|30931|30932" default="0" />
 
         <!-- Storage -->
         <setting label="30327" type="lsep" />
