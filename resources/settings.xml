@@ -179,7 +179,7 @@
 
         <setting label="30590" type="lsep" />
         <setting id="autoload_torrents" type="bool" label="30421" default="true" />
-        <setting id="autoload_torrents_paused" type="bool" label="30515" default="true" />
+        <setting id="load_torrents_paused" type="bool" label="30515" default="false" />
 
         <setting label="30591" type="lsep" />
         <setting id="connections_limit" label="30027" type="number" default="" />

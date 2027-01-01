@@ -11,6 +11,7 @@
     - Added "Maximum magnets per provider" to "Built-in search settings", 20 by default. Sites that return magnet links directly now show more results, as these need no more requests. "Maximum results per provider" is for torrent files and for sites where the page of each result has to be opened.
     - Web UI: films the device cannot play are converted while they play: DTS sound, 10-bit H.264, HEVC in browsers without it, HDR and Dolby Vision. Separate audio and subtitle files of a torrent can be chosen too. Kodi still gets the file itself.
     - Added "Convert films the Web UI cannot play" to "Playback", on by default. The graphics card helps on Windows and Linux x64, it can be left out.
+    - Fixed "Load torrents from torrents folder paused": it had no effect, the torrents were started anyway. It is off by default now, torrents then come back as you left them, running or paused.
 
 [B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-31
     - Pages of the add-on open faster in Kodi.
