@@ -30,6 +30,7 @@
     - Web UI: lists open faster with a big library. Sorting and filtering the library no longer waits once a month until all details are read again.
     - The list of the Elementum library in Kodi needs less memory.
     - Watchlists and collections of Trakt and the other trackers open in pages, like all other lists, and so do your lists on Simkl, MDBList and Scrob. A long one no longer waits for the details of all its movies and shows. "Elements per page" sets how many a page has.
+    - Fixed the watchlist, collection, history and lists of Trakt showing their old version, for up to a week, when a request to Trakt failed right after they had changed.
     - "My Progress" opens at once: the details of the next episodes are loaded in the background after a sync with the tracker.
     - Lists you open once a week show up at once too: details of movies and shows are kept for a week after they expire, before it was three days.
     - The list of torrents opens at once, also with hundreds of them. It waited for the details of the movie or show of each torrent, one after another.
