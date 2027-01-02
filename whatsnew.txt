@@ -6,6 +6,10 @@
     - It is driven by community.
     - Source is open, so you can fork everything and contribute back.
 
+[B][COLOR red]0.1.127[/COLOR][/B] - 2027-01-02
+    - Fixed library substitutions with network paths, like smb://nas/library, nfs://nas/library or \\nas\library: Kodi got a wrong path, and its items were not recognized as files of the library of Elementum.
+    - Web UI: the left and right arrow keys always seek in the player. Once the controls had been hidden, they moved between the buttons instead.
+
 [B][COLOR red]0.1.126[/COLOR][/B] - 2027-01-02
     - AI assistants like Claude can use Elementum: they find movies and shows, search, add and control torrents, and change your library, watched marks and lists. They connect to the MCP server at /mcp, for example http://127.0.0.1:65220/mcp, with the login of Elementum if you have set one. They can't start a playback or change settings.
     - Fixed 4K torrents missing in results of Torrentio with the built-in search, for example from Rutracker: all its trackers shared 10 results, now each tracker has its own limit.
