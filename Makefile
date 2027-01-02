@@ -41,7 +41,7 @@ help:
 	@echo "  zipfiles             Build per-arch zips in parallel (JOBS=$(JOBS))"
 	@echo
 	@echo "Release:"
-	@echo "  upload               Create GitHub release v<version> and upload all zips (needs github-release)"
+	@echo "  upload               Create GitHub release v<version>, upload all zips and start the build of the Docker image (needs github-release and gh)"
 	@echo
 	@echo "Development:"
 	@echo "  deps                 Download platform_detect into resources/site-packages"
@@ -112,6 +112,9 @@ upload:
 		--tag v$(VERSION) \
 		--file $(NAME)-$(VERSION).zip \
 		--name $(NAME)-$(VERSION).zip
+
+	# The Docker image is made of these zips
+	gh workflow run image.yml --repo ElementumOrg/elementum-docker
 
 clean_arch:
 	 rm -f $(ZIP_FILE)
