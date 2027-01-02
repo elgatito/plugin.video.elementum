@@ -56,6 +56,17 @@ class T(unittest.TestCase):
         return sf.build_bundle(self.d, info, {"os": "linux", "arch": "x64", "kodi": 21, "build": "b", "version": ""},
                                tr, lambda k: VALUES.get(k, ""), lambda kind, region: self.lang(kind, region), existing, setter, baseline)
 
+    def test_settings_of(self):
+        path = os.path.join(self.d, "burst.xml")
+        with open(path, "w") as f:
+            f.write("""<settings><category><setting label="1" type="lsep" />
+                <setting id="use_yts" type="bool" /><setting id="yts_alias" type="text" />
+                <setting id="max_results" type="slider" option="int" range="1,1,25" />
+                <setting id="min_size" type="slider" option="float" range="0,0.25,100" />
+                <setting id="max_size" type="slider" option="float" range="1,0.25,500" /></category></settings>""")
+        got = sf.settings_of(path, {"use_yts": "false", "use_gone": "true", "max_results": "40", "min_size": "0.25", "max_size": "0"})
+        self.assertEqual(got, {"use_yts": "false", "max_results": "25", "min_size": "0.25", "max_size": "1"})
+
     def test_types(self):
         s = self.bundle()["Settings"]
         self.assertIs(s["b_on"], True)

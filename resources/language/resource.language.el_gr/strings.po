@@ -3153,3 +3153,19 @@ msgstr "Ναι, χωρίς την κάρτα γραφικών"
 msgctxt "#30932"
 msgid "Off"
 msgstr "Όχι"
+
+msgctxt "#30933"
+msgid "Export settings to the Burst add-on"
+msgstr "Εξαγωγή ρυθμίσεων στο πρόσθετο Burst"
+
+msgctxt "#30934"
+msgid "Replace the settings of the Burst add-on with those of the built-in search?"
+msgstr "Αντικατάσταση των ρυθμίσεων του πρόσθετου Burst με αυτές της ενσωματωμένης αναζήτησης;"
+
+msgctxt "#30935"
+msgid "Burst settings updated"
+msgstr "Οι ρυθμίσεις του Burst ενημερώθηκαν"
+
+msgctxt "#30936"
+msgid "The settings of the Burst add-on are not available"
+msgstr "Οι ρυθμίσεις του πρόσθετου Burst δεν είναι διαθέσιμες"

@@ -3151,3 +3151,19 @@ msgstr "Igen, a videokártya nélkül"
 msgctxt "#30932"
 msgid "Off"
 msgstr "Nem"
+
+msgctxt "#30933"
+msgid "Export settings to the Burst add-on"
+msgstr "Beállítások exportálása a Burst kiegészítőbe"
+
+msgctxt "#30934"
+msgid "Replace the settings of the Burst add-on with those of the built-in search?"
+msgstr "Lecseréli a Burst kiegészítő beállításait a beépített keresés beállításaira?"
+
+msgctxt "#30935"
+msgid "Burst settings updated"
+msgstr "A Burst beállításai frissítve"
+
+msgctxt "#30936"
+msgid "The settings of the Burst add-on are not available"
+msgstr "A Burst kiegészítő beállításai nem érhetők el"

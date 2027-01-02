@@ -3159,3 +3159,19 @@ msgstr "Oui, sans la carte graphique"
 msgctxt "#30932"
 msgid "Off"
 msgstr "Non"
+
+msgctxt "#30933"
+msgid "Export settings to the Burst add-on"
+msgstr "Exporter les paramètres vers l'extension Burst"
+
+msgctxt "#30934"
+msgid "Replace the settings of the Burst add-on with those of the built-in search?"
+msgstr "Remplacer les paramètres de l'extension Burst par ceux de la recherche intégrée ?"
+
+msgctxt "#30935"
+msgid "Burst settings updated"
+msgstr "Paramètres de Burst mis à jour"
+
+msgctxt "#30936"
+msgid "The settings of the Burst add-on are not available"
+msgstr "Les paramètres de l'extension Burst ne sont pas disponibles"

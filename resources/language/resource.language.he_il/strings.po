@@ -3154,3 +3154,19 @@ msgstr "כן, ללא כרטיס המסך"
 msgctxt "#30932"
 msgid "Off"
 msgstr "לא"
+
+msgctxt "#30933"
+msgid "Export settings to the Burst add-on"
+msgstr "ייצוא הגדרות להרחבה Burst"
+
+msgctxt "#30934"
+msgid "Replace the settings of the Burst add-on with those of the built-in search?"
+msgstr "להחליף את הגדרות ההרחבה Burst בהגדרות החיפוש המובנה?"
+
+msgctxt "#30935"
+msgid "Burst settings updated"
+msgstr "הגדרות Burst עודכנו"
+
+msgctxt "#30936"
+msgid "The settings of the Burst add-on are not available"
+msgstr "הגדרות ההרחבה Burst אינן זמינות"

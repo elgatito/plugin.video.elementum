@@ -3150,3 +3150,19 @@ msgstr "Aan, zonder de videokaart"
 msgctxt "#30932"
 msgid "Off"
 msgstr "Uit"
+
+msgctxt "#30933"
+msgid "Export settings to the Burst add-on"
+msgstr "Instellingen exporteren naar de Burst-add-on"
+
+msgctxt "#30934"
+msgid "Replace the settings of the Burst add-on with those of the built-in search?"
+msgstr "Instellingen van de Burst-add-on vervangen door die van de ingebouwde zoekfunctie?"
+
+msgctxt "#30935"
+msgid "Burst settings updated"
+msgstr "Burst-instellingen bijgewerkt"
+
+msgctxt "#30936"
+msgid "The settings of the Burst add-on are not available"
+msgstr "De instellingen van de Burst-add-on zijn niet beschikbaar"

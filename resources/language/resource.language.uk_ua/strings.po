@@ -3150,3 +3150,19 @@ msgstr "Так, без відеокарти"
 msgctxt "#30932"
 msgid "Off"
 msgstr "Ні"
+
+msgctxt "#30933"
+msgid "Export settings to the Burst add-on"
+msgstr "Експортувати налаштування в додаток Burst"
+
+msgctxt "#30934"
+msgid "Replace the settings of the Burst add-on with those of the built-in search?"
+msgstr "Замінити налаштування додатка Burst налаштуваннями вбудованого пошуку?"
+
+msgctxt "#30935"
+msgid "Burst settings updated"
+msgstr "Налаштування Burst оновлено"
+
+msgctxt "#30936"
+msgid "The settings of the Burst add-on are not available"
+msgstr "Налаштування додатка Burst недоступні"

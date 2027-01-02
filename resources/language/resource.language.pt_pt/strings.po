@@ -3149,3 +3149,19 @@ msgstr "Sim, sem a placa gráfica"
 msgctxt "#30932"
 msgid "Off"
 msgstr "Não"
+
+msgctxt "#30933"
+msgid "Export settings to the Burst add-on"
+msgstr "Exportar definições para o add-on Burst"
+
+msgctxt "#30934"
+msgid "Replace the settings of the Burst add-on with those of the built-in search?"
+msgstr "Substituir as definições do add-on Burst pelas da pesquisa integrada?"
+
+msgctxt "#30935"
+msgid "Burst settings updated"
+msgstr "Definições do Burst atualizadas"
+
+msgctxt "#30936"
+msgid "The settings of the Burst add-on are not available"
+msgstr "As definições do add-on Burst não estão disponíveis"
