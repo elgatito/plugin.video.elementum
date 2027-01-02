@@ -33,6 +33,7 @@
     - "My Progress" opens at once: the details of the next episodes are loaded in the background after a sync with the tracker.
     - Lists you open once a week show up at once too: details of movies and shows are kept for a week after they expire, before it was three days.
     - The list of torrents opens at once, also with hundreds of them. It waited for the details of the movie or show of each torrent, one after another.
+    - Fixed torrent files of some sites, for example anifilm.pro, that could not be opened by their link: their list of trackers is written in a wrong way.
 
 [B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-31
     - Pages of the add-on open faster in Kodi.
