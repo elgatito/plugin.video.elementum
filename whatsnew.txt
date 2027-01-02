@@ -6,24 +6,41 @@
     - It is driven by community.
     - Source is open, so you can fork everything and contribute back.
 
-[B][COLOR red]0.1.126[/COLOR][/B] - 2026-12-31
+[B][COLOR red]0.1.126[/COLOR][/B] - 2027-01-02
+    - AI assistants like Claude can use Elementum: they find movies and shows, search, add and control torrents, and change your library, watched marks and lists. They connect to the MCP server at /mcp, for example http://127.0.0.1:65220/mcp, with the login of Elementum if you have set one. They can't start a playback or change settings.
     - Fixed 4K torrents missing in results of Torrentio with the built-in search, for example from Rutracker: all its trackers shared 10 results, now each tracker has its own limit.
     - Added "Maximum magnets per provider" to "Built-in search settings", 20 by default. Sites that return magnet links directly now show more results, as these need no more requests. "Maximum results per provider" is for torrent files and for sites where the page of each result has to be opened.
     - Web UI: films the device cannot play are converted while they play: DTS sound, 10-bit H.264, HEVC in browsers without it, HDR and Dolby Vision. Separate audio and subtitle files of a torrent can be chosen too. Kodi still gets the file itself.
     - Added "Convert films the Web UI cannot play" to "Playback", on by default. The graphics card helps on Windows and Linux x64, it can be left out.
+    - Separate audio files of a torrent no longer count as episodes, or as files to choose from, when it has a video.
     - Fixed "Load torrents from torrents folder paused": it had no effect, the torrents were started anyway. It is off by default now, torrents then come back as you left them, running or paused.
     - Fixed torrents going around your proxy when "Use Antizapret proxy" was left on: your own address was visible to others.
     - With "Use Proxy for trackers" alone, the addresses of trackers are looked up through the proxy too, if it is a SOCKS5 one.
     - Fixed "Connections limit": a torrent never used more than 75 connections. Your limits also stay when a "Libtorrent settings profile" is chosen, which replaced them.
-    - Fixed DHT, LSD and UPnP staying off until the next start after libtorrent.config was changed. Negative numbers and comments after a value work in it.
+    - Fixed DHT, LSD and UPnP staying off until the next start after libtorrent.config was changed. Negative numbers and comments after a value work in it, and it is also read when you make it while Elementum runs.
     - Fixed "Language code for subtitles": subtitles in the language of Kodi were loaded first anyway.
     - Fixed "Disable background progress dialog on playback": a dialog that was open stayed on the screen during the playback.
     - Fixed "Log level" for the part of the add-on that runs in Kodi: it always wrote everything.
     - Videos start faster when torrents are saved to the disk: the first pieces are requested from all peers at full speed. The next episode of the same torrent starts about half a second sooner.
     - Fixed picture errors with torrents saved to a slow disk, like a memory card or a network folder: parts that were not written yet were sent to the player as zeros.
+    - Fixed playback with the memory storage stopping for good when the whole torrent fits into the memory.
+    - Fixed "Choose stream automatically" in the context menu: it showed the list of torrents anyway.
+    - Play and Download in the context menu now work for a whole show of the Kodi library: they take its next episode that is not watched. This needs Elementum Context Helper 0.0.18.
+    - Fixed a search with your own text not asking for the text when there were saved results.
+    - Fixed seeding limits pausing a torrent that waited for you to choose its files: a file you chose later was not downloaded.
+    - Fixed a paused torrent staying paused when you add it again to download all its files.
+    - Episodes in torrents with very many files are found and saved faster.
+    - Fixed crashes: on harmful or damaged torrent files, when a magnet was assigned to a movie or episode before its files were known, on incomplete answers of TMDB, and sometimes when a video started.
     - Fixed Elementum not starting anymore after a power cut left a damaged TV guide file: the guide is loaded again.
-    - A failure while the library is refreshed or synced no longer stops Elementum.
+    - A failure in the background, for example while the library is refreshed or synced, no longer stops Elementum.
+    - Elementum writes less to the disk, which helps most with microSD cards: torrents that only seed are saved every 5 minutes, those that play from the memory not at all, and lists that are still the same are not saved again. TV guides take less space.
+    - If a service like Trakt or TMDB asks Elementum to wait, it waits for a minute at most. Before, lists could hang for much longer.
     - Built-in search: results are filtered twice as fast, and torrent files are found faster on sites where the page of each result has to be opened. Fixed broken links to them when another link came before on the same line.
+    - Fixed removing a movie or show from the library deleting its whole folder, also with other videos in it. The sync with a tracker and the removal of duplicate shows did that too. Now only the files of Elementum are deleted, and the folder when nothing else is left in it.
+    - Fixed movies in the same folder getting one library file for all of them.
+    - Fixed a removed movie or show coming back after a restart when its library file was still there.
+    - The library works when its disk is connected after the start of Elementum, before it needed a restart.
+    - Fixed movies and episodes you paused on another device: Kodi got a rounded position and the time of another time zone.
     - Fixed a show that could not be added, for example to a read-only library, counting as being in the library.
     - Removing a show whose files are gone asks to remove it from the Kodi library too, as for movies. A movie whose files could not be deleted stays in the Kodi library.
     - Fixed having to log in to Trakt or another tracker again, when its login was renewed in the same moment as the settings were saved.
@@ -39,6 +56,10 @@
     - Fixed torrent files of some sites, for example anifilm.pro, that could not be opened by their link: their list of trackers is written in a wrong way.
     - Skins get the poster of the show for seasons and episodes (tvshow.poster), and Up Next shows it instead of the poster of the season.
     - Added "Import settings from the Burst add-on" and "Export settings to the Burst add-on" to "Providers": the built-in search and Burst have separate settings, now they can be copied in both directions: enabled providers, logins, mirrors and filters. The export leaves the cookie sync of Burst as it is.
+    - If a provider add-on was disabled because of errors, they are counted anew when you enable it again.
+    - Apps can add torrents through the JSON API: a magnet, a link to a torrent file or an info hash.
+    - Elementum is built with OpenSSL 3.5 instead of 1.1.1, which gets no free security updates anymore.
+    - The license of Elementum is now GPL-3.0. The code published before stays under the MIT license too.
 
 [B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-31
     - Pages of the add-on open faster in Kodi.
