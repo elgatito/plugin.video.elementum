@@ -25,6 +25,10 @@
     - Built-in search: results are filtered twice as fast, and torrent files are found faster on sites where the page of each result has to be opened. Fixed broken links to them when another link came before on the same line.
     - Fixed a show that could not be added, for example to a read-only library, counting as being in the library.
     - Removing a show whose files are gone asks to remove it from the Kodi library too, as for movies. A movie whose files could not be deleted stays in the Kodi library.
+    - Fixed having to log in to Trakt or another tracker again, when its login was renewed in the same moment as the settings were saved.
+    - Fixed OpenSubtitles: after the username was changed, subtitles were downloaded with the old account for up to a day. A login that is no longer valid is renewed.
+    - Web UI: lists open faster with a big library. Sorting and filtering the library no longer waits once a month until all details are read again.
+    - The list of the Elementum library in Kodi needs less memory.
 
 [B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-31
     - Pages of the add-on open faster in Kodi.
