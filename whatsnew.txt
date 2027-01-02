@@ -28,6 +28,7 @@
     - Removing a show whose files are gone asks to remove it from the Kodi library too, as for movies. A movie whose files could not be deleted stays in the Kodi library.
     - Fixed having to log in to Trakt or another tracker again, when its login was renewed in the same moment as the settings were saved.
     - Fixed OpenSubtitles: after the username was changed, subtitles were downloaded with the old account for up to a day. A login that is no longer valid is renewed.
+    - Web UI and the TV app: added a light theme, "Settings → Theme", which can also follow the system of your computer or phone. It is used in all apps, like the language. The player is always dark.
     - Web UI: lists open faster with a big library. Sorting and filtering the library no longer waits once a month until all details are read again.
     - The list of the Elementum library in Kodi needs less memory.
     - Watchlists and collections of Trakt and the other trackers open in pages, like all other lists, and so do your lists on Simkl, MDBList and Scrob. A long one no longer waits for the details of all its movies and shows. "Elements per page" sets how many a page has.
