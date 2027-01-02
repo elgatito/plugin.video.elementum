@@ -19,6 +19,9 @@
     - Fixed "Language code for subtitles": subtitles in the language of Kodi were loaded first anyway.
     - Fixed "Disable background progress dialog on playback": a dialog that was open stayed on the screen during the playback.
     - Fixed "Log level" for the part of the add-on that runs in Kodi: it always wrote everything.
+    - Videos start faster when torrents are saved to the disk: the first pieces are requested from all peers at full speed.
+    - Fixed Elementum not starting anymore after a power cut left a damaged TV guide file: the guide is loaded again.
+    - A failure while the library is refreshed or synced no longer stops Elementum.
 
 [B][COLOR red]0.1.125[/COLOR][/B] - 2026-12-31
     - Pages of the add-on open faster in Kodi.
